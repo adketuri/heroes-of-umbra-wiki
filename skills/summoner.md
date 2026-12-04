@@ -12,35 +12,35 @@ The Summoner skill tree specializes in summoning creatures that passively attack
 
 ## Tier 1
 
-#### **Spark**
+#### [**Spark**](/skills/summoner/spark)
 
 Deals short-range magical damage. Hits twice.
 
-#### **Ruthless**
+#### [**Ruthless**](/skills/summoner/ruthless)
 
 Defeating an enemy gives a small chance to restore 1 EP.
 
-#### **Summon: Skull**
+#### [**Summon: Skull**](/skills/summoner/summon-skull)
 
 Summons a skull enemy that shoots fireballs.
 
 ## Tier 2
 
-#### **Summon: Guardian**
+#### [**Summon: Guardian**](/skills/summoner/summon-guardian)
 
 Summons a guardian that slowly recovers health of nearby allies.
 
-#### **Siphon**
+#### [**Siphon**](/skills/summoner/siphon)
 
 Damages a nearby enemy and heals a percentage of health.
 
-#### **Barbaric Aura**
+#### [**Barbaric Aura**](/skills/summoner/barbaric-aura)
 
 All nearby allies receive boosted damage.
 
 ## Tier 3
 
-#### **Mindful Aura**
+#### [**Mindful Aura**](/skills/summoner/mindful-aura)
 
 All nearby allies receive boosted EP regeneration.
 
@@ -48,24 +48,24 @@ All nearby allies receive boosted EP regeneration.
 
 A self-buff that boosts crit rate and weapon power.
 
-#### **Binding Contract**
+#### [**Binding Contract**](/skills/summoner/binding-contract)
 
 Increases summon duration
 
-#### **Plasma Rain**
+#### [**Plasma Rain**](/skills/summoner/plasma-rain)
 
 Drop plasma bolts around the player.
 
 ## Tier 4
 
-#### **Storm**
+#### [**Storm**](/skills/summoner/storm)
 
 All summons cast a lightning spell.
 
-#### **Etherial Walk**
+#### [**Etherial Walk**](/skills/summoner/etherial-walk)
 
 Obtain a brief movement speed boost, damaging enemies in your path.
 
-#### **Auto-Summon**
+#### [**Auto-Summon**](/skills/summoner/auto-summon)
 
 Chance to automatically summon when defeating an enemy.

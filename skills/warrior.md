@@ -12,59 +12,59 @@ The Warrior skill tree specializes in dealing large amounts of Physical damage t
 
 ## Tier 1
 
-#### **Strike**
+#### [**Strike**](/skills/warrior/strike)
 
-Swing with massive strength to deal damage to nearby enemies. Deals up to 400% damage at rank 9.
+Swing with massive strength to deal damage to nearby enemies.
 
-#### **Leap**
+#### [**Leap**](/skills/warrior/leap)
 
 Leap forward with a burst of speed, damaging enemies in your path. Leap damage and distance is improved every rank.
 
-#### **Weapon Knowledge**
+#### [**Weapon Knowledge**](/skills/warrior/weapon-knowledge)
 
 Passively boosts damage of all physical attacks and abilities slightly.
 
-#### **Regenerate**
+#### [**Regenerate**](/skills/warrior/regenerate)
 
 Automatically regenerate a bit of health over time. The greater the level, the more HP you recover. While out-of-combat, the HP regen rate is doubled.
 
 ## Tier 2
 
-#### **Weapon Toss**
+#### [**Weapon Toss**](/skills/warrior/weapon-toss)
 
 Throw your weapon like a boomerang, damaging all enemies in your path. Applies slow.
 
-#### **Counter**
+#### [**Counter**](/skills/warrior/counter)
 
-Passively reflect back a portion of all touch damage dealt to you. Each rank grants a 1.5% reduction to all damage, and of that damage received, 33.3..% of it, per rank, is reflected back. At rank 9, the player will receive a 13.5% reduction in damage and return back 300% of the damage dealt. Additionally provides a bonus to max HP.
+Passively reflect back a portion of all touch damage dealt to you. Additionally provides a bonus to max HP.
 
-#### **Leech**
+#### [**Leech**](/skills/warrior/leech)
 
-A self-buff that heals a portion of your health per swing back to the attacker. At rank 9, 2.5% of the attacker's max HP is returned for each attack. 
+A self-buff that heals a portion of your health per swing back to the attacker.
 
-> Note, Leech HP recovery is normalized based on your attack speed, so at 200% attack speed, 1.25% (instead of 2.5%) HP is returned each swing.
+> Note, Leech HP recovery is normalized based on your attack speed: the faster you attack, the less HP each swing returns.
 {.is-info}
 
 ## Tier 3
 
-#### **Berserk**
+#### [**Berserk**](/skills/warrior/berserk)
 
 A self-buff that boosts crit rate and weapon power.
 
-#### **Earthquake**
+#### [**Earthquake**](/skills/warrior/earthquake)
 
 Damages all enemies on the ground. Must be cast from midair.
 
-#### **Cyclone**
+#### [**Cyclone**](/skills/warrior/cyclone)
 
 Briefly turn into a small cyclone, increasing speed, defense, and rapidly damaging anything in your path. Additional ranks increase the damage and duration.
 
 ## Tier 4
 
-#### **Blitz**
+#### [**Blitz**](/skills/warrior/blitz)
 
 Dash forward, dealing massive damage to enemies in your path.
 
-#### **Endurance**
+#### [**Endurance**](/skills/warrior/endurance)
 
 Passively increases your attack power when your EP is less than 6.

@@ -49,3 +49,5 @@ Previously, there were two skill trees to choose from: [Physical](/skills/warrio
 1.1.0 Introduced the [Spiritual](/skills/monk) tree.
 
 1.2.0 Introduced the [Ranged](/skills/gunner) tree.
+
+1.3.0 Introduced the [Summoner](/skills/summoner) tree.
