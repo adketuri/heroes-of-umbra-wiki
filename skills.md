@@ -14,23 +14,27 @@ Skills max at Rank 9. Some equipment may add ranks to a particular skill and eve
 
 ## Skill Trees
 
-There are currently five skill trees to choose from.
+See the [Skill List](/skills/list) for every skill and its numbers at each rank.
 
-### [Power](/stats/power)\-based
+There are currently six skill trees to choose from.
 
--   [**Physical**](/skills/physical)
+### Power\-based
+
+-   [**Warrior**](/skills/warrior) (Physical)
     -   Straightforward, easy-to-play, medium-mobility tanky or damage-oriented fighters. Features the strongest (and most expensive) damage-dealing spell in the entire game.
--   [**Agile**](/skills/agile)
+-   [**Rogue**](/skills/rogue) (Agile)
     -   Speed and combo-oriented attacks make this class tricky but rewarding. If you like daggers, crits, and rogue-style gameplay, this is a good tree to focus on.
--   [**Ranged**](/skills/ranged)
+-   [**Gunner**](/skills/gunner) (Ranged)
     -   Master of artillery and ranged weapons. From grenades to rockets, this tree overwhelms enemies from afar.
 
-### [Wisdom](/stats/wisdom)\-based
+### Wisdom\-based
 
--   [**Magical**](/skills/magical)
+-   [**Mage**](/skills/mage) (Magical)
     -   Spellcaster that primarily relies on EP to cast powerful spells and buffs. Requires some management of EP to not turn into a potato, but there's a lot of ways to build this mage.
--   [**Spiritual**](/skills/spiritual)
+-   [**Monk**](/skills/monk) (Spiritual)
     -   Focused on party play, the Spiritual tree uses the souls of dead enemies to deal devastating combos and support allies in need.
+-   [**Summoner**](/skills/summoner)
+    -   Calls on summons and auras to fight alongside the party. Summons fire at enemies or heal allies on their own, while auras boost the damage and EP regen of everyone nearby.
 
 ## Skill Ranks
 
@@ -40,8 +44,8 @@ Other than some eccentric builds, It is generally recommended to minimize mixing
 
 ## Skill Tree Updates
 
-Previously, there were two skill trees to choose from: [Physical](/skills/physical) and [Magical](/skills/magical); however, 0.30a introduced a third tree: [Agile](/skills/agile).
+Previously, there were two skill trees to choose from: [Physical](/skills/warrior) and [Magical](/skills/mage); however, 0.30a introduced a third tree: [Agile](/skills/rogue).
 
-1.1.0 Introduced the [Spiritual](/skills/spiritual) tree.
+1.1.0 Introduced the [Spiritual](/skills/monk) tree.
 
-1.2.0 Introduced the [Ranged](/skills/ranged) tree.
+1.2.0 Introduced the [Ranged](/skills/gunner) tree.
