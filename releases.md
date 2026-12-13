@@ -2,13 +2,62 @@
 title: Version History
 description: All the changelogs
 published: true
-date: 2024-06-22T18:03:24.454Z
+date: 2026-12-13T01:59:36.528Z
 tags: 
 editor: markdown
 dateCreated: 2023-03-18T17:09:04.395Z
 ---
 
-# 1.4.0 (Beta)
+# 1.5.0
+## Card Albums & Blessings
+* Card Albums - the monster cards you collect can be registered into a card album by using them from the menu. Once added, the monster's stats and drop rates are displayed. Progress is shared amongst all characters.
+* Access the album from any storage NPC, or the /album command.
+* Fountain Blessings - Duplicate cards you acquire can be dropped into the fountain in the first village to apply a 20-minute server-wide buff. 
+* The fountain blessing boosts move speed, attack speed, coins, shards, crit, boss damage, elite spawn rate, card drop rate, orb garden time, and orb essence drop rate.
+* The more cards you collect, the stronger this buff becomes.
+
+## QOL Changes
+* Skill details are shown in the skills section of the menu. Damage percentages, cooldown duration, and so on, are shown now.
+* Pet autofeed - Use the /autofeed command or toggle it from the settings. 
+* Teleport crystals - Now allow you to teleport to any other player in your game
+* More Snake attack types in the orb gardens
+* Camera improvements, better lookahead so it doesn't drag behind.
+* Most status effects are saved to the character profile now, so buffs aren't lost when you disconnect or stop playing.
+
+## Save Stability
+* Overhauled saves to be written atomically, and on the correct threads.
+* The game also saves backup copies/recovery snapshots
+* Dreamstone (save syncing/cloud saves) got some stability improvements as well: pending saves go thru a queue which automatically retries and persists thru game restarts.
+
+## Balance
+* Improved scaling when multiple players join games. It now decays, so the enemy's hp/attack power per player joined slowly reduces.
+* Any blacksmith can repair equipment now. (Previously only the one on the summit in the snow area could.) Repair cost pre-rebirth is substantially lower.
+* Orb rank can no longer drop when carrying a low ranking player.
+* Money dropped into the fountain now scales by rank.
+* Dropped the max fall speed, slowed down some platforms in the first few dungeons.
+* Barrier no longer prevents attacks, skills from being cast. Instead, EP regen is paused while inside. It also prevents a few extra attacks from getting through.
+* Plasma Rain has more range.
+* Rolls on skills (for gems, gear) will now pick either a random skill from your primary tree or pick a skill based on existing learned skills (any rank) with equal chance.
+* Earthquake from enemies (Brobots) has reduced range, damage reduces by distance, and now honors a proper cooldown (less spam)
+* Orb garden enemy pool is smoothed out a bit, fewer spikes around rank 80 and beyond, whereas pre-80 is mostly the same.
+* Angel Wings in the factory is now on the main path, so you're less likely to miss it.
+
+## Fixes
+
+* Packets can't impersonate other players
+* Player IDs wont collide over long sessions with multiple reconnects
+* Malformed packets won't crash the host (lol oops)
+* /kick command needs a password (it was defaulting to an empty string double oops) and you can no longer /kick yourself
+* Fewer freezes on disconnect/reconnect
+* Fixed a memory leak and occasional freeze opening the world map (about 5 mb every time you opened the world map, im so sorry......)
+* Gameplay is consistent on higher refresh rate monitors. No more getting destroyed by acid pools on your 144 hz displays.
+* Servers no longer run ~15% slower than clients (I was destroyed by ROUNDING!!)
+* Fixed shaders not compiling on certain architectures (now you can see elite mobs properly)
+* Fixed an "Unable to start JVM" error for one person at least. The game will fallback to DirectX if there are any issues with OpenGL. You can force DirectX by adding "angle" (without quotes) to the launch args.
+* Corrected physics on icy slopes
+* Prevent Money Finder prestige perk from also giving the Item Finder perk (Item Finder did nothing)
+
+# 1.4.0
 ## Save Synchronization
 Players can synchronize save data across devices, unlock additional game features, and support independent game development with [dreamstone](/dreamstone).
 ## Game Server Creation
