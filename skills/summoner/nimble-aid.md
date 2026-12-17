@@ -1,14 +1,14 @@
 ---
-title: Binding Contract
-description: Increases duration of all summons.
+title: Nimble Aid
+description: Increases cast speed of all summons.
 published: true
-date: 2026-12-04T13:34:13.000Z
+date: 2026-12-16T20:07:11.000Z
 tags: skills
 editor: markdown
 dateCreated: 2023-02-16T00:00:00.000Z
 ---
 
-Increases duration of all summons.
+Increases cast speed of all summons.
 
 |Attribute|Value|
 |-|-|

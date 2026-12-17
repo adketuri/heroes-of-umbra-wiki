@@ -2,7 +2,7 @@
 title: Skill List
 description: Every skill with its per-rank numbers
 published: true
-date: 2026-12-04T13:34:13.000Z
+date: 2026-12-16T20:07:11.000Z
 tags: skills
 editor: markdown
 dateCreated: 2023-02-16T00:00:00.000Z
@@ -134,7 +134,7 @@ Generated from the game's skill formulas. See [Skills](/skills) for how skill tr
 
 ## Tier 3
  * [Mindful Aura](/skills/summoner/mindful-aura)
- * [Binding Contract](/skills/summoner/binding-contract)
+ * [Nimble Aid](/skills/summoner/nimble-aid)
  * [Plasma Rain](/skills/summoner/plasma-rain)
 
 ## Tier 4

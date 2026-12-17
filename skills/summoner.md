@@ -48,9 +48,9 @@ All nearby allies receive boosted EP regeneration.
 
 A self-buff that boosts crit rate and weapon power.
 
-#### [**Binding Contract**](/skills/summoner/binding-contract)
+#### [**Nimble Aid**](/skills/summoner/nimble-aid)
 
-Increases summon duration
+Increases the cast speed of all summons
 
 #### [**Plasma Rain**](/skills/summoner/plasma-rain)
 
