@@ -2,7 +2,7 @@
 title: Bomblobber
 description: Passively auto-launch grenades, rockets, and snipes.
 published: true
-date: 2026-12-04T13:34:13.000Z
+date: 2026-12-17T18:18:35.000Z
 tags: skills
 editor: markdown
 dateCreated: 2023-02-16T00:00:00.000Z
@@ -19,14 +19,14 @@ Passively auto-launch grenades, rockets, and snipes.
 # Ranks
 |Rank|Chance|
 |-|-|
-|1|15%|
-|2|18%|
-|3|20%|
-|4|23%|
-|5|25%|
-|6|28%|
-|7|30%|
-|8|33%|
-|9|35%|
+|1|5%|
+|2|7%|
+|3|8%|
+|4|10%|
+|5|12%|
+|6|13%|
+|7|15%|
+|8|17%|
+|9|18%|
 
 Ranks from equipment add on top of these and can go past rank 9.

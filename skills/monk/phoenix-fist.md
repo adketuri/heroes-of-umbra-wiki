@@ -2,7 +2,7 @@
 title: Phoenix Fist
 description: Deals lots of damage/heals players.
 published: true
-date: 2026-12-04T13:34:13.000Z
+date: 2026-12-17T18:18:35.000Z
 tags: skills
 editor: markdown
 dateCreated: 2023-02-16T00:00:00.000Z
@@ -20,14 +20,14 @@ Deals lots of damage/heals players.
 # Ranks
 |Rank|Damage|Heal|
 |-|-|-|
-|1|1450%|2%|
-|2|1500%|4%|
-|3|1550%|7%|
-|4|1600%|9%|
-|5|1650%|11%|
+|1|1200%|2%|
+|2|1300%|4%|
+|3|1400%|7%|
+|4|1500%|9%|
+|5|1600%|11%|
 |6|1700%|13%|
-|7|1750%|16%|
-|8|1800%|18%|
-|9|1850%|20%|
+|7|1800%|16%|
+|8|1900%|18%|
+|9|2000%|20%|
 
 Ranks from equipment add on top of these and can go past rank 9.

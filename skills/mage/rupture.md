@@ -2,7 +2,7 @@
 title: Rupture
 description: Heavily damages slowed enemies.
 published: true
-date: 2026-12-04T13:34:13.000Z
+date: 2026-12-17T18:18:35.000Z
 tags: skills
 editor: markdown
 dateCreated: 2023-02-16T00:00:00.000Z
@@ -20,14 +20,14 @@ Heavily damages slowed enemies.
 # Ranks
 |Rank|Damage|
 |-|-|
-|1|400%|
-|2|450%|
-|3|500%|
-|4|550%|
-|5|600%|
-|6|650%|
-|7|700%|
-|8|750%|
-|9|800%|
+|1|500%|
+|2|600%|
+|3|700%|
+|4|800%|
+|5|900%|
+|6|1000%|
+|7|1100%|
+|8|1200%|
+|9|1300%|
 
 Ranks from equipment add on top of these and can go past rank 9.
