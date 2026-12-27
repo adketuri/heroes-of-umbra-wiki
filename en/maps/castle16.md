@@ -2,14 +2,15 @@
 title: castle16
 description: ''
 published: true
-date: '2023-09-17T03:32:47.663Z'
+date: '2026-12-27T23:25:02.000Z'
 tags:
   - maps
 editor: markdown
-dateCreated: '2023-03-01T01:12:21.234Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
+
+[![castle16](/maps/images/castle16.png)](/maps/images/castle16.png)
 
 # Adjacent Maps
  * [castle15](/maps/castle15) (North)
  * [castle17](/maps/castle17) (East)
-

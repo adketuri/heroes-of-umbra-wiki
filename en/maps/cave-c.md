@@ -2,12 +2,14 @@
 title: cave_c
 description: ''
 published: true
-date: '2023-09-17T03:33:36.396Z'
+date: '2026-12-27T23:25:02.000Z'
 tags:
   - maps
 editor: markdown
-dateCreated: '2023-03-01T01:13:14.243Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
+
+[![cave_c](/maps/images/cave-c.png)](/maps/images/cave-c.png)
 
 # Monsters
  * [Bat](/monsters/bat)
@@ -19,4 +21,3 @@ dateCreated: '2023-03-01T01:13:14.243Z'
 
 # Treasures
  * [Horns](/items/horns)
-

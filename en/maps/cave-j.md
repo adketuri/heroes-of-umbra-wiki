@@ -2,12 +2,14 @@
 title: cave_j
 description: ''
 published: true
-date: '2023-09-17T03:33:56.956Z'
+date: '2026-12-27T23:25:02.000Z'
 tags:
   - maps
 editor: markdown
-dateCreated: '2023-03-01T01:13:37.851Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
+
+[![cave_j](/maps/images/cave-j.png)](/maps/images/cave-j.png)
 
 # Monsters
  * [Kappa](/monsters/kappa)
@@ -18,4 +20,3 @@ dateCreated: '2023-03-01T01:13:37.851Z'
 
 # NPCs and Objects
  * teleport5
-

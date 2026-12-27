@@ -2,12 +2,14 @@
 title: snow16
 description: ''
 published: true
-date: '2023-09-17T03:39:39.117Z'
+date: '2026-12-27T23:25:02.000Z'
 tags:
   - maps
 editor: markdown
-dateCreated: '2023-03-01T01:19:59.671Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
+
+[![snow16](/maps/images/snow16.png)](/maps/images/snow16.png)
 
 # Monsters
  * [Crystal](/monsters/crystal)
@@ -15,4 +17,3 @@ dateCreated: '2023-03-01T01:19:59.671Z'
 
 # Adjacent Maps
  * [snow15](/maps/snow15) (West)
-

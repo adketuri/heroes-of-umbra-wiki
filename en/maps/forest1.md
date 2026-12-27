@@ -2,12 +2,14 @@
 title: forest1
 description: ''
 published: true
-date: '2023-09-17T03:38:13.267Z'
+date: '2026-12-27T23:25:02.000Z'
 tags:
   - maps
 editor: markdown
-dateCreated: '2023-03-01T01:18:22.173Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
+
+[![forest1](/maps/images/forest1.png)](/maps/images/forest1.png)
 
 # Monsters
  * [Slime](/monsters/slime)
@@ -20,4 +22,3 @@ dateCreated: '2023-03-01T01:18:22.173Z'
 # NPCs and Objects
  * test
  * combo
-

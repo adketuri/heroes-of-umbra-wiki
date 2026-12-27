@@ -2,12 +2,14 @@
 title: field06
 description: ''
 published: true
-date: '2023-09-17T03:37:49.196Z'
+date: '2026-12-27T23:25:02.000Z'
 tags:
   - maps
 editor: markdown
-dateCreated: '2023-03-01T01:17:55.323Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
+
+[![field06](/maps/images/field06.png)](/maps/images/field06.png)
 
 # Monsters
  * [Brown Wolf](/monsters/brown-wolf)
@@ -16,4 +18,3 @@ dateCreated: '2023-03-01T01:17:55.323Z'
 # Adjacent Maps
  * [field07](/maps/field07) (West)
  * [field09](/maps/field09) (East)
-

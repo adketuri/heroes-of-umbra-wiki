@@ -2,12 +2,14 @@
 title: snow3
 description: ''
 published: true
-date: '2023-09-17T03:40:25.987Z'
+date: '2026-12-27T23:25:02.000Z'
 tags:
   - maps
 editor: markdown
-dateCreated: '2023-03-01T01:20:49.992Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
+
+[![snow3](/maps/images/snow3.png)](/maps/images/snow3.png)
 
 # Monsters
  * [Goose](/monsters/goose)
@@ -17,4 +19,3 @@ dateCreated: '2023-03-01T01:20:49.992Z'
  * [snow2](/maps/snow2) (East)
  * [snow4](/maps/snow4) (West)
  * [snow25](/maps/snow25) (North)
-

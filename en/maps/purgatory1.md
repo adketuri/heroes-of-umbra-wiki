@@ -2,13 +2,14 @@
 title: purgatory1
 description: ''
 published: true
-date: '2023-09-17T03:39:15.444Z'
+date: '2026-12-27T23:25:02.000Z'
 tags:
   - maps
 editor: markdown
-dateCreated: '2023-03-01T01:19:32.968Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
+
+[![purgatory1](/maps/images/purgatory1.png)](/maps/images/purgatory1.png)
 
 # Adjacent Maps
  * [purgatory2](/maps/purgatory2) (South)
-

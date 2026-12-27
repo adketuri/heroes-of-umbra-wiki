@@ -2,12 +2,14 @@
 title: snowtown
 description: ''
 published: true
-date: '2023-09-17T03:41:14.074Z'
+date: '2026-12-27T23:25:02.000Z'
 tags:
   - maps
 editor: markdown
-dateCreated: '2023-03-01T01:21:40.848Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
+
+[![snowtown](/maps/images/snowtown.png)](/maps/images/snowtown.png)
 
 # Adjacent Maps
  * [snow1](/maps/snow1) (West)
@@ -26,4 +28,3 @@ dateCreated: '2023-03-01T01:21:40.848Z'
  * hat_shop
  * blacksmith
  * storage
-

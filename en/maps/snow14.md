@@ -2,12 +2,14 @@
 title: snow14
 description: ''
 published: true
-date: '2023-09-17T03:39:33.366Z'
+date: '2026-12-27T23:25:02.000Z'
 tags:
   - maps
 editor: markdown
-dateCreated: '2023-03-01T01:19:52.980Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
+
+[![snow14](/maps/images/snow14.png)](/maps/images/snow14.png)
 
 # Monsters
  * [Goose](/monsters/goose)
@@ -19,4 +21,3 @@ dateCreated: '2023-03-01T01:19:52.980Z'
 
 # Treasures
  * [Cold Axe](/items/cold-axe)
-

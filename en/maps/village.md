@@ -2,12 +2,14 @@
 title: village
 description: ''
 published: true
-date: '2023-09-17T03:41:17.151Z'
+date: '2026-12-27T23:25:02.000Z'
 tags:
   - maps
 editor: markdown
-dateCreated: '2023-03-01T01:21:44.211Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
+
+[![village](/maps/images/village.png)](/maps/images/village.png)
 
 # Monsters
  * [Target](/monsters/target)
@@ -31,4 +33,3 @@ dateCreated: '2023-03-01T01:21:44.211Z'
  * item_shop
  * weapon_shop
  * storage
-

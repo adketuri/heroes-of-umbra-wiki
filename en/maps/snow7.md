@@ -2,12 +2,14 @@
 title: snow7
 description: ''
 published: true
-date: '2023-09-17T03:40:44.574Z'
+date: '2026-12-27T23:25:02.000Z'
 tags:
   - maps
 editor: markdown
-dateCreated: '2023-03-01T01:21:10.235Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
+
+[![snow7](/maps/images/snow7.png)](/maps/images/snow7.png)
 
 # Monsters
  * [Baby Yeti](/monsters/baby-yeti)
@@ -20,4 +22,3 @@ dateCreated: '2023-03-01T01:21:10.235Z'
 
 # Treasures
  * [Ice Charm](/items/ice-charm)
-

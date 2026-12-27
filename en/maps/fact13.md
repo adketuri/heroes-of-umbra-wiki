@@ -2,12 +2,14 @@
 title: fact13
 description: ''
 published: true
-date: '2023-09-17T03:36:23.955Z'
+date: '2026-12-27T23:25:02.000Z'
 tags:
   - maps
 editor: markdown
-dateCreated: '2023-03-01T01:16:21.974Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
+
+[![fact13](/maps/images/fact13.png)](/maps/images/fact13.png)
 
 # Adjacent Maps
  * [fact12](/maps/fact12) (East)
@@ -15,4 +17,3 @@ dateCreated: '2023-03-01T01:16:21.974Z'
 
 # NPCs and Objects
  * quest-mechanic2
-

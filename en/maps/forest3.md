@@ -2,12 +2,14 @@
 title: forest3
 description: ''
 published: true
-date: '2023-09-17T03:38:19.153Z'
+date: '2026-12-27T23:25:02.000Z'
 tags:
   - maps
 editor: markdown
-dateCreated: '2023-03-01T01:18:29.023Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
+
+[![forest3](/maps/images/forest3.png)](/maps/images/forest3.png)
 
 # Monsters
  * [Beholder](/monsters/beholder)
@@ -15,4 +17,3 @@ dateCreated: '2023-03-01T01:18:29.023Z'
 # Adjacent Maps
  * [forest2](/maps/forest2) (West)
  * [forest_a](/maps/forest-a) (East)
-

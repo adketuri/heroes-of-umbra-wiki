@@ -2,12 +2,14 @@
 title: snowinner5
 description: ''
 published: true
-date: '2023-09-17T03:41:07.797Z'
+date: '2026-12-27T23:25:02.000Z'
 tags:
   - maps
 editor: markdown
-dateCreated: '2023-03-01T01:21:34.047Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
+
+[![snowinner5](/maps/images/snowinner5.png)](/maps/images/snowinner5.png)
 
 # Adjacent Maps
  * [snow17](/maps/snow17) (12, 5)
@@ -18,4 +20,3 @@ dateCreated: '2023-03-01T01:21:34.047Z'
 
 # Treasures
  * [Gem Box](/items/gem-box)
-

@@ -2,12 +2,14 @@
 title: forest6
 description: ''
 published: true
-date: '2023-09-17T03:38:28.140Z'
+date: '2026-12-27T23:25:02.000Z'
 tags:
   - maps
 editor: markdown
-dateCreated: '2023-03-01T01:18:38.957Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
+
+[![forest6](/maps/images/forest6.png)](/maps/images/forest6.png)
 
 # Monsters
  * [Beholder](/monsters/beholder)
@@ -18,4 +20,3 @@ dateCreated: '2023-03-01T01:18:38.957Z'
 
 # NPCs and Objects
  * pet
-

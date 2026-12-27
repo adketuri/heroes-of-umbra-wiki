@@ -2,14 +2,15 @@
 title: fact11
 description: ''
 published: true
-date: '2023-09-17T03:36:17.932Z'
+date: '2026-12-27T23:25:02.000Z'
 tags:
   - maps
 editor: markdown
-dateCreated: '2023-03-01T01:16:15.294Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
+
+[![fact11](/maps/images/fact11.png)](/maps/images/fact11.png)
 
 # Adjacent Maps
  * [fact10](/maps/fact10) (North)
  * [fact12](/maps/fact12) (West)
-

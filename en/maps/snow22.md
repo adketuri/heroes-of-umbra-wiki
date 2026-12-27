@@ -2,12 +2,14 @@
 title: snow22
 description: ''
 published: true
-date: '2023-09-17T03:39:59.441Z'
+date: '2026-12-27T23:25:02.000Z'
 tags:
   - maps
 editor: markdown
-dateCreated: '2023-03-01T01:20:23.254Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
+
+[![snow22](/maps/images/snow22.png)](/maps/images/snow22.png)
 
 # Adjacent Maps
  * [snowboss](/maps/snowboss) (South)
@@ -15,4 +17,3 @@ dateCreated: '2023-03-01T01:20:23.254Z'
 
 # NPCs and Objects
  * heli-return
-

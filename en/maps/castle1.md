@@ -2,12 +2,14 @@
 title: castle1
 description: ''
 published: true
-date: '2023-09-17T03:32:26.670Z'
+date: '2026-12-27T23:25:02.000Z'
 tags:
   - maps
 editor: markdown
-dateCreated: '2023-03-01T01:11:58.043Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
+
+[![castle1](/maps/images/castle1.png)](/maps/images/castle1.png)
 
 # Monsters
  * [Ghoul](/monsters/ghoul)
@@ -18,4 +20,3 @@ dateCreated: '2023-03-01T01:11:58.043Z'
 
 # NPCs and Objects
  * castle-intro
-

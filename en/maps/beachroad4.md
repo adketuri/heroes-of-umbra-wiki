@@ -2,16 +2,18 @@
 title: beachroad4
 description: ''
 published: true
-date: '2023-09-17T03:46:12.073Z'
+date: '2026-12-27T23:25:02.000Z'
 tags:
   - maps
 editor: markdown
-dateCreated: '2023-09-11T05:51:19.373Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
+
+[![beachroad4](/maps/images/beachroad4.png)](/maps/images/beachroad4.png)
 
 # Monsters
  * [Crab](/monsters/crab)
- * [!mon_74](/monsters/mon_74)
+ * [Jellyfish](/monsters/jellyfish)
 
 # Adjacent Maps
  * [beachroad3](/maps/beachroad3) (North)
@@ -19,4 +21,3 @@ dateCreated: '2023-09-11T05:51:19.373Z'
 # NPCs and Objects
  * beachtele2
  * quest-beach
-

@@ -2,12 +2,14 @@
 title: forest8
 description: ''
 published: true
-date: '2023-09-17T03:38:33.877Z'
+date: '2026-12-27T23:25:02.000Z'
 tags:
   - maps
 editor: markdown
-dateCreated: '2023-03-01T01:18:45.549Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
+
+[![forest8](/maps/images/forest8.png)](/maps/images/forest8.png)
 
 # Monsters
  * [Zombie](/monsters/zombie)
@@ -16,4 +18,3 @@ dateCreated: '2023-03-01T01:18:45.549Z'
 # Adjacent Maps
  * [forest7](/maps/forest7) (West)
  * [forestboss](/maps/forestboss) (East)
-

@@ -2,12 +2,14 @@
 title: beachroad3
 description: ''
 published: true
-date: '2023-09-17T03:32:23.805Z'
+date: '2026-12-27T23:25:02.000Z'
 tags:
   - maps
 editor: markdown
-dateCreated: '2023-03-01T01:11:54.689Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
+
+[![beachroad3](/maps/images/beachroad3.png)](/maps/images/beachroad3.png)
 
 # Monsters
  * [Crab](/monsters/crab)
@@ -19,4 +21,3 @@ dateCreated: '2023-03-01T01:11:54.689Z'
 
 # NPCs and Objects
  * beachtele1
-

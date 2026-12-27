@@ -2,12 +2,14 @@
 title: forest_a
 description: ''
 published: true
-date: '2023-09-17T03:38:36.920Z'
+date: '2026-12-27T23:25:02.000Z'
 tags:
   - maps
 editor: markdown
-dateCreated: '2023-03-01T01:18:48.984Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
+
+[![forest_a](/maps/images/forest-a.png)](/maps/images/forest-a.png)
 
 # Monsters
  * [Slime](/monsters/slime)
@@ -21,4 +23,3 @@ dateCreated: '2023-03-01T01:18:48.984Z'
 
 # Treasures
  * [Matk Gem (wep)](/items/matk-gem-wep)
-

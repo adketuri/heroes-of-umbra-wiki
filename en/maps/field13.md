@@ -2,12 +2,14 @@
 title: field13
 description: ''
 published: true
-date: '2024-06-22T21:20:17.321Z'
+date: '2026-12-27T23:25:02.000Z'
 tags:
   - maps
 editor: markdown
-dateCreated: '2023-03-01T01:18:18.822Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
+
+[![field13](/maps/images/field13.png)](/maps/images/field13.png)
 
 # Monsters
  * [Dark Beholder](/monsters/dark-beholder)
@@ -18,4 +20,3 @@ dateCreated: '2023-03-01T01:18:18.822Z'
 
 # NPCs and Objects
  * hatch
-

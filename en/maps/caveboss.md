@@ -2,12 +2,14 @@
 title: caveboss
 description: ''
 published: true
-date: '2023-09-17T03:34:59.196Z'
+date: '2026-12-27T23:25:02.000Z'
 tags:
   - maps
 editor: markdown
-dateCreated: '2023-03-01T01:14:47.804Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
+
+[![caveboss](/maps/images/caveboss.png)](/maps/images/caveboss.png)
 
 # Monsters
  * [Frog King](/monsters/frog-king)
@@ -18,4 +20,3 @@ dateCreated: '2023-03-01T01:14:47.804Z'
 
 # Treasures
  * [Devil Wings](/items/devil-wings)
-

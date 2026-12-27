@@ -2,12 +2,14 @@
 title: cave_l
 description: ''
 published: true
-date: '2023-09-17T03:34:03.136Z'
+date: '2026-12-27T23:25:02.000Z'
 tags:
   - maps
 editor: markdown
-dateCreated: '2023-03-01T01:13:44.445Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
+
+[![cave_l](/maps/images/cave-l.png)](/maps/images/cave-l.png)
 
 # Monsters
  * [Frog](/monsters/frog)
@@ -18,4 +20,3 @@ dateCreated: '2023-03-01T01:13:44.445Z'
  * [cave_o](/maps/cave-o) (West)
  * [cave_q](/maps/cave-q) (East)
  * [cave_y](/maps/cave-y) (North)
-

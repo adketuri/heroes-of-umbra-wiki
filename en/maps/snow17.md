@@ -2,12 +2,14 @@
 title: snow17
 description: ''
 published: true
-date: '2023-09-17T03:39:41.967Z'
+date: '2026-12-27T23:25:02.000Z'
 tags:
   - maps
 editor: markdown
-dateCreated: '2023-03-01T01:20:03.331Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
+
+[![snow17](/maps/images/snow17.png)](/maps/images/snow17.png)
 
 # Adjacent Maps
  * [snow18](/maps/snow18) (West)
@@ -17,4 +19,3 @@ dateCreated: '2023-03-01T01:20:03.331Z'
 # NPCs and Objects
  * heli
  * teleport6
-

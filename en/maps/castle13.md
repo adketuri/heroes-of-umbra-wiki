@@ -2,12 +2,14 @@
 title: castle13
 description: ''
 published: true
-date: '2023-09-17T03:32:38.947Z'
+date: '2026-12-27T23:25:02.000Z'
 tags:
   - maps
 editor: markdown
-dateCreated: '2023-03-01T01:12:11.398Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
+
+[![castle13](/maps/images/castle13.png)](/maps/images/castle13.png)
 
 # Monsters
  * [Skellybrute](/monsters/skellybrute)
@@ -16,4 +18,3 @@ dateCreated: '2023-03-01T01:12:11.398Z'
 # Adjacent Maps
  * [castle12](/maps/castle12) (East)
  * [castle14](/maps/castle14) (West)
-

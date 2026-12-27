@@ -2,12 +2,14 @@
 title: forest_f
 description: ''
 published: true
-date: '2023-09-17T03:38:51.379Z'
+date: '2026-12-27T23:25:02.000Z'
 tags:
   - maps
 editor: markdown
-dateCreated: '2023-03-01T01:19:06.174Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
+
+[![forest_f](/maps/images/forest-f.png)](/maps/images/forest-f.png)
 
 # Monsters
  * [Goblin Rider](/monsters/goblin-rider)
@@ -18,4 +20,3 @@ dateCreated: '2023-03-01T01:19:06.174Z'
 
 # NPCs and Objects
  * quest-lostgirl
-

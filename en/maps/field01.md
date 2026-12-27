@@ -2,12 +2,14 @@
 title: field01
 description: ''
 published: true
-date: '2023-09-17T03:37:34.167Z'
+date: '2026-12-27T23:25:02.000Z'
 tags:
   - maps
 editor: markdown
-dateCreated: '2023-03-01T01:17:38.702Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
+
+[![field01](/maps/images/field01.png)](/maps/images/field01.png)
 
 # Monsters
  * [Snail](/monsters/snail)
@@ -18,4 +20,3 @@ dateCreated: '2023-03-01T01:17:38.702Z'
 
 # Treasures
  * [A.Spd Gem (wep)](/items/aspd-gem-wep)
-

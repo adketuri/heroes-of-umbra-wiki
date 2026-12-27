@@ -2,12 +2,14 @@
 title: snow13
 description: ''
 published: true
-date: '2023-09-17T03:39:30.345Z'
+date: '2026-12-27T23:25:02.000Z'
 tags:
   - maps
 editor: markdown
-dateCreated: '2023-03-01T01:19:49.677Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
+
+[![snow13](/maps/images/snow13.png)](/maps/images/snow13.png)
 
 # Monsters
  * [Christmas Yeti](/monsters/christmas-yeti)
@@ -16,4 +18,3 @@ dateCreated: '2023-03-01T01:19:49.677Z'
 # Adjacent Maps
  * [snow11](/maps/snow11) (North)
  * [snow14](/maps/snow14) (South)
-

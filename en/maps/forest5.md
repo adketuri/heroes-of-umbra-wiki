@@ -2,12 +2,14 @@
 title: forest5
 description: ''
 published: true
-date: '2023-09-17T03:38:25.023Z'
+date: '2026-12-27T23:25:02.000Z'
 tags:
   - maps
 editor: markdown
-dateCreated: '2023-03-01T01:18:35.661Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
+
+[![forest5](/maps/images/forest5.png)](/maps/images/forest5.png)
 
 # Monsters
  * [Red Slime](/monsters/red-slime)
@@ -19,4 +21,3 @@ dateCreated: '2023-03-01T01:18:35.661Z'
 
 # Treasures
  * [Pistol](/items/pistol)
-

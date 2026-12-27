@@ -2,12 +2,14 @@
 title: fact22-a
 description: ''
 published: true
-date: '2023-09-17T03:36:51.141Z'
+date: '2026-12-27T23:25:02.000Z'
 tags:
   - maps
 editor: markdown
-dateCreated: '2023-03-01T01:16:51.846Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
+
+[![fact22-a](/maps/images/fact22-a.png)](/maps/images/fact22-a.png)
 
 # Monsters
  * [Blue Scuttlebot](/monsters/blue-scuttlebot)
@@ -19,4 +21,3 @@ dateCreated: '2023-03-01T01:16:51.846Z'
 # Treasures
  * [Onyx Armor](/items/onyx-armor)
  * [Crafter's Masterwork](/items/crafters-masterwork)
-

@@ -2,12 +2,14 @@
 title: field05
 description: ''
 published: true
-date: '2023-09-17T03:37:46.005Z'
+date: '2026-12-27T23:25:02.000Z'
 tags:
   - maps
 editor: markdown
-dateCreated: '2023-03-01T01:17:51.966Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
+
+[![field05](/maps/images/field05.png)](/maps/images/field05.png)
 
 # Monsters
  * [Snail](/monsters/snail)
@@ -17,4 +19,3 @@ dateCreated: '2023-03-01T01:17:51.966Z'
  * [field04](/maps/field04) (East)
  * [field11](/maps/field11) (West)
  * [field07](/maps/field07) (South)
-

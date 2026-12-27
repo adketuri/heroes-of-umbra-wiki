@@ -2,12 +2,14 @@
 title: caveinner2
 description: ''
 published: true
-date: '2023-09-17T03:35:15.898Z'
+date: '2026-12-27T23:25:02.000Z'
 tags:
   - maps
 editor: markdown
-dateCreated: '2023-03-01T01:15:04.969Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
+
+[![caveinner2](/maps/images/caveinner2.png)](/maps/images/caveinner2.png)
 
 # Adjacent Maps
  * [cavetown](/maps/cavetown) (20, 6)
@@ -15,4 +17,3 @@ dateCreated: '2023-03-01T01:15:04.969Z'
 # NPCs and Objects
  * transform
  * teleport4
-

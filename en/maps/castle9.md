@@ -2,12 +2,14 @@
 title: castle9
 description: ''
 published: true
-date: '2023-09-17T03:33:11.281Z'
+date: '2026-12-27T23:25:02.000Z'
 tags:
   - maps
 editor: markdown
-dateCreated: '2023-03-01T01:12:47.628Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
+
+[![castle9](/maps/images/castle9.png)](/maps/images/castle9.png)
 
 # Monsters
  * [Keep Beholder](/monsters/keep-beholder)
@@ -18,4 +20,3 @@ dateCreated: '2023-03-01T01:12:47.628Z'
 
 # NPCs and Objects
  * castle-tele-1
-

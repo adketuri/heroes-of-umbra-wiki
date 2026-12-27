@@ -2,12 +2,14 @@
 title: snowinner2
 description: ''
 published: true
-date: '2023-09-17T03:40:57.459Z'
+date: '2026-12-27T23:25:02.000Z'
 tags:
   - maps
 editor: markdown
-dateCreated: '2023-03-01T01:21:23.965Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
+
+[![snowinner2](/maps/images/snowinner2.png)](/maps/images/snowinner2.png)
 
 # Adjacent Maps
  * [snowtown](/maps/snowtown) (12, 5)
@@ -15,4 +17,3 @@ dateCreated: '2023-03-01T01:21:23.965Z'
 # NPCs and Objects
  * blacksmith
  * gem-shop2
-

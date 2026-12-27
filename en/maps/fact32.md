@@ -2,12 +2,14 @@
 title: fact32
 description: ''
 published: true
-date: '2023-09-17T03:37:25.144Z'
+date: '2026-12-27T23:25:02.000Z'
 tags:
   - maps
 editor: markdown
-dateCreated: '2023-03-01T01:17:28.624Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
+
+[![fact32](/maps/images/fact32.png)](/maps/images/fact32.png)
 
 # Monsters
  * [Golembot](/monsters/golembot)
@@ -16,4 +18,3 @@ dateCreated: '2023-03-01T01:17:28.624Z'
 # Adjacent Maps
  * [fact31](/maps/fact31) (West)
  * [fact33](/maps/fact33) (East)
-

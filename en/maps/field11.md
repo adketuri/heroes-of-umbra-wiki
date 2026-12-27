@@ -2,12 +2,14 @@
 title: field11
 description: ''
 published: true
-date: '2024-06-22T21:20:13.674Z'
+date: '2026-12-27T23:25:02.000Z'
 tags:
   - maps
 editor: markdown
-dateCreated: '2023-03-01T01:18:12.169Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
+
+[![field11](/maps/images/field11.png)](/maps/images/field11.png)
 
 # Monsters
  * [Snail](/monsters/snail)
@@ -20,4 +22,3 @@ dateCreated: '2023-03-01T01:18:12.169Z'
 
 # Treasures
  * [Wolf Cloak](/items/wolf-cloak)
-

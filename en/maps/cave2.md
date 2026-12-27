@@ -2,12 +2,14 @@
 title: cave2
 description: ''
 published: true
-date: '2023-09-17T03:33:20.115Z'
+date: '2026-12-27T23:25:02.000Z'
 tags:
   - maps
 editor: markdown
-dateCreated: '2023-03-01T01:12:57.583Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
+
+[![cave2](/maps/images/cave2.png)](/maps/images/cave2.png)
 
 # Monsters
  * [Kappa](/monsters/kappa)
@@ -16,4 +18,3 @@ dateCreated: '2023-03-01T01:12:57.583Z'
 # Adjacent Maps
  * [cave1](/maps/cave1) (North)
  * [cave3](/maps/cave3) (West)
-

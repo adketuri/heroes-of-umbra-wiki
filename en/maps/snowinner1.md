@@ -2,12 +2,14 @@
 title: snowinner1
 description: ''
 published: true
-date: '2023-09-17T03:40:54.143Z'
+date: '2026-12-27T23:25:02.000Z'
 tags:
   - maps
 editor: markdown
-dateCreated: '2023-03-01T01:21:20.677Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
+
+[![snowinner1](/maps/images/snowinner1.png)](/maps/images/snowinner1.png)
 
 # Adjacent Maps
  * [snowtown](/maps/snowtown) (19, 5)
@@ -15,4 +17,3 @@ dateCreated: '2023-03-01T01:21:20.677Z'
 
 # NPCs and Objects
  * snow-villager
-

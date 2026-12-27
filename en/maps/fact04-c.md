@@ -2,12 +2,14 @@
 title: fact04-c
 description: ''
 published: true
-date: '2023-09-17T03:35:42.454Z'
+date: '2026-12-27T23:25:02.000Z'
 tags:
   - maps
 editor: markdown
-dateCreated: '2023-03-01T01:15:34.973Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
+
+[![fact04-c](/maps/images/fact04-c.png)](/maps/images/fact04-c.png)
 
 # Monsters
  * [Red Scuttlebot](/monsters/red-scuttlebot)
@@ -15,4 +17,3 @@ dateCreated: '2023-03-01T01:15:34.973Z'
 # Adjacent Maps
  * [fact04-b](/maps/fact04-b) (West)
  * [fact04-d](/maps/fact04-d) (North)
-

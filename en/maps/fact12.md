@@ -2,12 +2,14 @@
 title: fact12
 description: ''
 published: true
-date: '2023-09-17T03:36:21.011Z'
+date: '2026-12-27T23:25:02.000Z'
 tags:
   - maps
 editor: markdown
-dateCreated: '2023-03-01T01:16:18.662Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
+
+[![fact12](/maps/images/fact12.png)](/maps/images/fact12.png)
 
 # Monsters
  * [Robo-Yeti](/monsters/robo-yeti)
@@ -16,4 +18,3 @@ dateCreated: '2023-03-01T01:16:18.662Z'
 # Adjacent Maps
  * [fact11](/maps/fact11) (East)
  * [fact13](/maps/fact13) (West)
-

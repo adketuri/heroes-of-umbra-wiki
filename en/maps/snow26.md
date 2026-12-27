@@ -2,15 +2,16 @@
 title: snow26
 description: ''
 published: true
-date: '2023-09-17T03:40:13.239Z'
+date: '2026-12-27T23:25:02.000Z'
 tags:
   - maps
 editor: markdown
-dateCreated: '2023-03-01T01:20:36.697Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
+
+[![snow26](/maps/images/snow26.png)](/maps/images/snow26.png)
 
 # Adjacent Maps
  * [snow25](/maps/snow25) (South)
  * [snow27](/maps/snow27) (East)
  * [snowinner6](/maps/snowinner6) (34, 9)
-
