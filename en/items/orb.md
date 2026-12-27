@@ -1,21 +1,12 @@
 ---
-title: orb
-description: ''
+title: Orb
+description: '!orb_desc'
 published: true
 date: '2023-09-17T03:44:59.085Z'
-tags: []
+tags:
+  - items
 editor: markdown
 dateCreated: '2023-09-11T05:49:26.245Z'
----
-
----
-title: Orb
-description: !orb_desc
-published: true
-date: 2023-09-16T16:37:47.000Z
-tags: items
-editor: markdown
-dateCreated: 2023-02-16T00:00:00.000Z
 ---
 
 !orb_desc

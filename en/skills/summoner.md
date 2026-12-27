@@ -45,9 +45,9 @@ All nearby allies receive boosted damage.
 
 All nearby allies receive boosted EP regeneration.
 
-#### [**Binding Contract**](/skills/summoner/binding-contract)
+#### [**Nimble Aid**](/skills/summoner/nimble-aid)
 
-Increases summon duration
+Increases the cast speed of all summons
 
 #### [**Plasma Rain**](/skills/summoner/plasma-rain)
 

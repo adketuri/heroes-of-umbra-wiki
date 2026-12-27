@@ -2,7 +2,7 @@
 title: Blitz
 description: Charge forward, dealing massive damage.
 published: true
-date: '2026-12-04T21:46:27.242Z'
+date: '2026-12-27T22:37:57.000Z'
 tags:
   - skills
 editor: markdown
@@ -21,15 +21,14 @@ Charge forward, dealing massive damage.
 # Ranks
 |Rank|Damage|
 |-|-|
-|1|1450%|
-|2|1500%|
-|3|1550%|
-|4|1600%|
-|5|1650%|
-|6|1700%|
-|7|1750%|
-|8|1800%|
-|9|1850%|
+|1|1433%|
+|2|1567%|
+|3|1700%|
+|4|1833%|
+|5|1967%|
+|6|2100%|
+|7|2233%|
+|8|2367%|
+|9|2500%|
 
 Ranks from equipment add on top of these and can go past rank 9.
-

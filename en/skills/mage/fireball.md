@@ -2,7 +2,7 @@
 title: Fireball
 description: Launch a horizontal fireball.
 published: true
-date: '2026-12-04T21:41:37.993Z'
+date: '2026-12-27T22:37:56.000Z'
 tags:
   - skills
 editor: markdown
@@ -21,15 +21,14 @@ Launch a horizontal fireball.
 # Ranks
 |Rank|Damage|
 |-|-|
-|1|102%|
-|2|124%|
-|3|147%|
-|4|169%|
-|5|191%|
-|6|213%|
-|7|236%|
-|8|258%|
-|9|280%|
+|1|93%|
+|2|127%|
+|3|160%|
+|4|193%|
+|5|227%|
+|6|260%|
+|7|293%|
+|8|327%|
+|9|360%|
 
 Ranks from equipment add on top of these and can go past rank 9.
-

@@ -1,15 +1,15 @@
 ---
 title: Barrier
-description: Creates a region that prevents all damage.
+description: Creates a region that prevents all damage. Disables EP regen.
 published: true
-date: '2026-12-04T21:41:19.827Z'
+date: '2026-12-27T22:37:56.000Z'
 tags:
   - skills
 editor: markdown
 dateCreated: '2026-12-04T21:41:15.208Z'
 ---
 
-Creates a region that prevents all damage.
+Creates a region that prevents all damage. Disables EP regen.
 
 |Attribute|Value|
 |-|-|
@@ -32,4 +32,3 @@ Creates a region that prevents all damage.
 |9|10s + STA x 0.13s|
 
 Ranks from equipment add on top of these and can go past rank 9. Values with stats in them (WIS, MATK, STA, max HP...) are formulas using your character's stats, before bonuses like Magic Mastery.
-

@@ -1,21 +1,12 @@
 ---
-title: summon-guardian
-description: ''
+title: 'Summon: Guardian'
+description: 'Summons a creature that periodically heals nearby allies.'
 published: true
 date: '2026-12-04T21:46:08.530Z'
-tags: []
+tags:
+  - skills
 editor: markdown
 dateCreated: '2026-12-04T21:46:04.255Z'
----
-
----
-title: Summon: Guardian
-description: Summons a creature that periodically heals nearby allies.
-published: true
-date: 2026-12-04T13:34:13.000Z
-tags: skills
-editor: markdown
-dateCreated: 2023-02-16T00:00:00.000Z
 ---
 
 Summons a creature that periodically heals nearby allies.
