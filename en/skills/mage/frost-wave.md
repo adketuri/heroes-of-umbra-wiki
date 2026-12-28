@@ -2,11 +2,11 @@
 title: Frost Wave
 description: Freezes enemies in front of the caster.
 published: true
-date: '2026-12-04T21:41:43.961Z'
+date: '2026-12-28T05:29:10.000Z'
 tags:
   - skills
 editor: markdown
-dateCreated: '2026-12-04T21:41:40.047Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
 
 Freezes enemies in front of the caster.
@@ -21,15 +21,14 @@ Freezes enemies in front of the caster.
 # Ranks
 |Rank|Damage|
 |-|-|
-|1|120%|
-|2|140%|
-|3|160%|
-|4|180%|
-|5|200%|
-|6|220%|
-|7|240%|
-|8|260%|
-|9|280%|
+|1|300%|
+|2|350%|
+|3|400%|
+|4|450%|
+|5|500%|
+|6|550%|
+|7|600%|
+|8|650%|
+|9|700%|
 
 Ranks from equipment add on top of these and can go past rank 9.
-
