@@ -2,11 +2,11 @@
 title: Horns
 description: Evil demon horns.
 published: true
-date: '2023-09-17T03:13:35.808Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - items
 editor: markdown
-dateCreated: '2023-02-17T06:46:04.350Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
 
 Evil demon horns.
@@ -26,7 +26,7 @@ Evil demon horns.
 |Def|12|
 
 # Dropped From
- * [Dark Beholder](/monsters/dark-beholder) (1%)
+ * [Dark Beholder](/monsters/dark-beholder) (0.75%)
 
 # Found in Treasures On Maps
  * [cave_c](/maps/cave-c)

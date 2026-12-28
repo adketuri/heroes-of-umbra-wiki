@@ -2,12 +2,14 @@
 title: Crab
 description: ''
 published: true
-date: '2026-12-27T21:53:22.455Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - monsters
 editor: markdown
-dateCreated: '2023-02-18T23:33:58.168Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
+
+![Crab](/monsters/images/crab.png)
 
 :::block-tabs
 ::block-tab{label="Standard Stats"}
@@ -49,7 +51,7 @@ dateCreated: '2023-02-18T23:33:58.168Z'
 |WalkSpeed|40|
 |JumpPower|80|
 |ExpVal|1,680|
-|Money|4|
+|Money|5|
 |Projectile|No|
 |Element|Neutral|
 ::
@@ -65,5 +67,4 @@ dateCreated: '2023-02-18T23:33:58.168Z'
  * [Usali](/items/usali) (3%)
  * [Crab Claw](/items/crab-claw) (0.75%)
  * [Egg](/items/egg) (0.75%)
- * [Crab Card](/items/crab-card) (0.05%)
-
+ * [Crab Card](/items/crab-card) (0.1%)

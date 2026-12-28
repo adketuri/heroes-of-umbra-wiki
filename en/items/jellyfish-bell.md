@@ -2,11 +2,11 @@
 title: Jellyfish Bell
 description: A piece of a jellyfish. Seems safe to touch.
 published: true
-date: '2023-09-17T03:43:09.338Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - items
 editor: markdown
-dateCreated: '2023-09-11T05:46:25.859Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
 
 A piece of a jellyfish. Seems safe to touch.
@@ -21,5 +21,4 @@ A piece of a jellyfish. Seems safe to touch.
 
 
 # Dropped From
- * [Jellyfish](/monsters/jellyfish) (Quest, 20%)
-
+ * [Jellyfish](/monsters/jellyfish) (Quest, 25%)

@@ -2,11 +2,11 @@
 title: Templar Great Helm
 description: A sturdy helmet worn by Templar Knights
 published: true
-date: '2023-09-17T03:45:53.800Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - items
 editor: markdown
-dateCreated: '2023-09-11T05:50:38.267Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
 
 A sturdy helmet worn by Templar Knights
@@ -27,5 +27,4 @@ A sturdy helmet worn by Templar Knights
 |Hp|24|
 
 # Dropped From
- * [Dark Brobot](/monsters/dark-brobot) (1%)
-
+ * [Dark Brobot](/monsters/dark-brobot) (0.75%)

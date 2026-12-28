@@ -2,11 +2,11 @@
 title: Crab Claw
 description: This claw may be used as an accessory.
 published: true
-date: '2023-09-17T03:09:57.843Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - items
 editor: markdown
-dateCreated: '2023-02-17T06:41:55.962Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
 
 This claw may be used as an accessory.
@@ -26,5 +26,4 @@ This claw may be used as an accessory.
 |Def|3|
 
 # Dropped From
- * [Crab](/monsters/crab) (1%)
-
+ * [Crab](/monsters/crab) (0.75%)

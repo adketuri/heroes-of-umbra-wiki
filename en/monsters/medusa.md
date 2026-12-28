@@ -2,12 +2,14 @@
 title: Medusa
 description: ''
 published: true
-date: '2026-12-27T21:53:25.600Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - monsters
 editor: markdown
-dateCreated: '2023-02-18T23:35:06.654Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
+
+![Medusa](/monsters/images/medusa.png)
 
 :::block-tabs
 ::block-tab{label="Standard Stats"}
@@ -56,5 +58,4 @@ dateCreated: '2023-02-18T23:35:06.654Z'
 :::
 
 # Drops
- * [Medusa Card](/items/medusa-card) (0.05%)
-
+ * [Medusa Card](/items/medusa-card) (0.1%)

@@ -2,11 +2,11 @@
 title: Rice Field Hat
 description: Increases Flips acquired by 30%
 published: true
-date: '2023-09-17T03:23:48.957Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - items
 editor: markdown
-dateCreated: '2023-02-17T06:57:49.942Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
 
 Increases Flips acquired by 30%
@@ -27,5 +27,4 @@ Increases Flips acquired by 30%
 |Crit|10|
 
 # Dropped From
- * [Red Frog](/monsters/red-frog) (1%)
-
+ * [Red Frog](/monsters/red-frog) (0.75%)

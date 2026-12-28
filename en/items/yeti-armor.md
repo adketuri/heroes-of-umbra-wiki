@@ -2,11 +2,11 @@
 title: Yeti Armor
 description: Armor crafted by mighty Yetis.
 published: true
-date: '2023-09-17T03:27:34.889Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - items
 editor: markdown
-dateCreated: '2023-02-17T07:02:09.233Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
 
 Armor crafted by mighty Yetis.
@@ -28,5 +28,4 @@ Armor crafted by mighty Yetis.
 |Hp|5|
 
 # Dropped From
- * [Mama Yeti](/monsters/mama-yeti) (11%)
-
+ * [Mama Yeti](/monsters/mama-yeti) (15%)

@@ -2,11 +2,11 @@
 title: Heal Ring
 description: Wear it to increase your recovery.
 published: true
-date: '2023-09-17T03:13:09.190Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - items
 editor: markdown
-dateCreated: '2023-02-17T06:45:31.231Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
 
 Wear it to increase your recovery.
@@ -26,6 +26,5 @@ Wear it to increase your recovery.
 |Mdef|15|
 
 # Dropped From
- * [Blue Slime](/monsters/blue-slime) (1%)
- * [Camo. Yeti](/monsters/camo-yeti) (1%)
-
+ * [Blue Slime](/monsters/blue-slime) (0.75%)
+ * [Camo. Yeti](/monsters/camo-yeti) (0.75%)

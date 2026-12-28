@@ -2,11 +2,11 @@
 title: Orb of Ransack
 description: Reduces Ransack cooldown.
 published: true
-date: '2024-06-22T21:18:44.598Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - items
 editor: markdown
-dateCreated: '2023-03-01T00:23:36.126Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
 
 Reduces Ransack cooldown.
@@ -22,6 +22,5 @@ Reduces Ransack cooldown.
 # Stats
 |Stat|Value|
 |-|-|
-|Def|8|
+|Def|10|
 |Cdmg|10|
-

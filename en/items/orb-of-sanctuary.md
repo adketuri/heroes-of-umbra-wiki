@@ -2,11 +2,11 @@
 title: Orb of Sanctuary
 description: Summons two additional sanctuaries.
 published: true
-date: '2024-06-22T21:18:56.362Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - items
 editor: markdown
-dateCreated: '2023-03-01T00:23:45.883Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
 
 Summons two additional sanctuaries.
@@ -22,5 +22,4 @@ Summons two additional sanctuaries.
 # Stats
 |Stat|Value|
 |-|-|
-|Crit|11|
-
+|Hp|11|

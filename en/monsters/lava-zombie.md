@@ -2,12 +2,14 @@
 title: Lava Zombie
 description: ''
 published: true
-date: '2026-12-27T21:53:25.472Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - monsters
 editor: markdown
-dateCreated: '2023-02-18T23:34:59.365Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
+
+![Lava Zombie](/monsters/images/lava-zombie.png)
 
 :::block-tabs
 ::block-tab{label="Standard Stats"}
@@ -58,7 +60,7 @@ dateCreated: '2023-02-18T23:34:59.365Z'
 |WalkSpeed|40|
 |JumpPower|10|
 |ExpVal|273,600|
-|Money|55|
+|Money|77|
 |Projectile|Yes|
 |Element|Undead|
 ::
@@ -72,5 +74,4 @@ dateCreated: '2023-02-18T23:34:59.365Z'
  * [Hanatii](/items/hanatii) (3%)
  * [Zombie Charm](/items/zombie-charm) (0.75%)
  * [Lava Ray](/items/lava-ray) (0.75%)
- * [Lava Zombie Card](/items/lava-zombie-card) (0.05%)
-
+ * [Lava Zombie Card](/items/lava-zombie-card) (0.1%)

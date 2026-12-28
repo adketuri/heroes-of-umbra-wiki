@@ -2,11 +2,11 @@
 title: Jump Gem (acc)
 description: Compounds with Other. 30% success rate.
 published: true
-date: '2023-09-17T03:43:15.477Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - items
 editor: markdown
-dateCreated: '2023-09-11T05:46:33.758Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
 
 Compounds with Other. 30% success rate.
@@ -21,5 +21,4 @@ Compounds with Other. 30% success rate.
 
 
 # Dropped From
- * [Red Frog](/monsters/red-frog) (1%)
-
+ * [Red Frog](/monsters/red-frog) (0.75%)

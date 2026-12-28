@@ -2,12 +2,14 @@
 title: Keep Beholder
 description: ''
 published: true
-date: '2026-12-27T21:53:29.079Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - monsters
 editor: markdown
-dateCreated: '2023-09-16T23:45:43.212Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
+
+![Keep Beholder](/monsters/images/keep-beholder.png)
 
 :::block-tabs
 ::block-tab{label="Standard Stats"}
@@ -52,7 +54,7 @@ dateCreated: '2023-09-16T23:45:43.212Z'
 |Def|75|
 |Mdef|150|
 |ExpVal|5,201,600|
-|Money|140|
+|Money|196|
 |Projectile|Yes|
 |Element|Neutral|
 ::
@@ -69,5 +71,4 @@ dateCreated: '2023-09-16T23:45:43.212Z'
  * [Super Usali](/items/super-usali) (3%)
  * [Orb](/items/orb) (0.75%)
  * [Seal of the Crusade](/items/seal-of-the-crusade) (0.75%)
- * [Keep Beholder Card](/items/keep-beholder-card) (0.05%)
-
+ * [Keep Beholder Card](/items/keep-beholder-card) (0.1%)

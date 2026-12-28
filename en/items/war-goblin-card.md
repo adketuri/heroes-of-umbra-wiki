@@ -1,15 +1,15 @@
 ---
 title: War Goblin Card
-description: A rare card from a monster.
+description: A card dropped from a monster.
 published: true
-date: '2023-09-17T03:26:54.400Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - items
 editor: markdown
-dateCreated: '2023-02-17T07:01:24.308Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
 
-A rare card from a monster.
+A card dropped from a monster.
 
 |Attribute|Value|
 |-|-|
@@ -18,5 +18,4 @@ A rare card from a monster.
 |Sell Price|750 Flips|
 |Type|Card|
 |Stackable|Yes|
-
 

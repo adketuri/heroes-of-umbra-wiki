@@ -2,11 +2,11 @@
 title: Magic Charm
 description: A charm representing wise courage.
 published: true
-date: '2023-09-17T03:15:15.356Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - items
 editor: markdown
-dateCreated: '2023-02-17T06:48:00.382Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
 
 A charm representing wise courage.
@@ -26,5 +26,4 @@ A charm representing wise courage.
 |Mdef|5|
 
 # Dropped From
- * [Zombie](/monsters/zombie) (1%)
-
+ * [Zombie](/monsters/zombie) (0.75%)

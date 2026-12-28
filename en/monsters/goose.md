@@ -2,12 +2,14 @@
 title: Goose
 description: ''
 published: true
-date: '2026-12-27T21:53:25.123Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - monsters
 editor: markdown
-dateCreated: '2023-02-18T23:34:37.918Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
+
+![Goose](/monsters/images/goose.png)
 
 :::block-tabs
 ::block-tab{label="Standard Stats"}
@@ -58,7 +60,7 @@ dateCreated: '2023-02-18T23:34:37.918Z'
 |WalkSpeed|65|
 |JumpPower|100|
 |ExpVal|16,200|
-|Money|20|
+|Money|28|
 |Projectile|No|
 |Element|Neutral|
 ::
@@ -75,5 +77,4 @@ dateCreated: '2023-02-18T23:34:37.918Z'
  * [Gem Box](/items/gem-box) (3%)
  * [Frostbite](/items/frostbite) (0.75%)
  * [Egg](/items/egg) (0.75%)
- * [Goose Card](/items/goose-card) (0.05%)
-
+ * [Goose Card](/items/goose-card) (0.1%)

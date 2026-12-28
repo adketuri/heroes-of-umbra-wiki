@@ -2,11 +2,11 @@
 title: Scraps Stash
 description: Contains a few Scraps for crafting final equipment.
 published: true
-date: '2023-09-17T03:45:32.892Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - items
 editor: markdown
-dateCreated: '2023-09-11T05:50:10.749Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
 
 Contains a few Scraps for crafting final equipment.
@@ -21,7 +21,6 @@ Contains a few Scraps for crafting final equipment.
 
 
 # Dropped From
- * [Skellybrute](/monsters/skellybrute) (1%)
- * [Dark Brobot](/monsters/dark-brobot) (1%)
- * [Goblin Spider](/monsters/goblin-spider) (1%)
-
+ * [Skellybrute](/monsters/skellybrute) (0.75%)
+ * [Dark Brobot](/monsters/dark-brobot) (0.75%)
+ * [Goblin Spider](/monsters/goblin-spider) (0.75%)

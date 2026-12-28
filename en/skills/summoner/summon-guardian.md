@@ -1,12 +1,12 @@
 ---
 title: 'Summon: Guardian'
-description: 'Summons a creature that periodically heals nearby allies.'
+description: Summons a creature that periodically heals nearby allies.
 published: true
-date: '2026-12-04T21:46:08.530Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - skills
 editor: markdown
-dateCreated: '2026-12-04T21:46:04.255Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
 
 Summons a creature that periodically heals nearby allies.
@@ -32,4 +32,3 @@ Summons a creature that periodically heals nearby allies.
 |9|9/9 x WIS x MATK / 20 + 90|4s|20s|
 
 Ranks from equipment add on top of these and can go past rank 9. Values with stats in them (WIS, MATK, STA, max HP...) are formulas using your character's stats, before bonuses like Magic Mastery.
-

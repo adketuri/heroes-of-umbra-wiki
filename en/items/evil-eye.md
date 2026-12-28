@@ -2,11 +2,11 @@
 title: Evil Eye
 description: A dark, powerful casting tool.
 published: true
-date: '2023-09-17T03:11:22.006Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - items
 editor: markdown
-dateCreated: '2023-02-17T06:43:30.007Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
 
 A dark, powerful casting tool.
@@ -26,5 +26,4 @@ A dark, powerful casting tool.
 |Matk|60|
 
 # Dropped From
- * [Dragonbot](/monsters/dragonbot) (11%)
-
+ * [Dragonbot](/monsters/dragonbot) (15%)

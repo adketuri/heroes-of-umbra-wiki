@@ -2,11 +2,11 @@
 title: Mini Robo Yeti
 description: A cute robot yeti accessory.
 published: true
-date: '2023-09-17T03:15:50.621Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - items
 editor: markdown
-dateCreated: '2023-02-17T06:48:40.513Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
 
 A cute robot yeti accessory.
@@ -27,5 +27,4 @@ A cute robot yeti accessory.
 |Def|20|
 
 # Dropped From
- * [Dragonbot](/monsters/dragonbot) (11%)
-
+ * [Dragonbot](/monsters/dragonbot) (15%)

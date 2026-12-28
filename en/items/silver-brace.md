@@ -2,11 +2,11 @@
 title: Silver Brace
 description: A sturdy defensive accessory.
 published: true
-date: '2023-09-17T03:24:48.623Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - items
 editor: markdown
-dateCreated: '2023-02-17T06:58:58.407Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
 
 A sturdy defensive accessory.
@@ -27,6 +27,5 @@ A sturdy defensive accessory.
 |Def|25|
 
 # Dropped From
- * [Robo Beholder](/monsters/robo-beholder) (1%)
- * [Henchman](/monsters/henchman) (1%)
-
+ * [Robo Beholder](/monsters/robo-beholder) (0.75%)
+ * [Henchman](/monsters/henchman) (0.75%)

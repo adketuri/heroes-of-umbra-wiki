@@ -2,12 +2,14 @@
 title: Noface
 description: ''
 published: true
-date: '2026-12-27T21:53:24.231Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - monsters
 editor: markdown
-dateCreated: '2023-02-18T23:35:10.143Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
+
+![Noface](/monsters/images/noface.png)
 
 :::block-tabs
 ::block-tab{label="Standard Stats"}
@@ -55,7 +57,7 @@ dateCreated: '2023-02-18T23:35:10.143Z'
 |Mdef|15|
 |WalkSpeed|20|
 |ExpVal|5,100|
-|Money|54|
+|Money|75|
 |Projectile|Yes|
 |Element|Neutral|
 ::
@@ -68,5 +70,4 @@ dateCreated: '2023-02-18T23:35:10.143Z'
  * [Usali](/items/usali) (3%)
  * [No Face Mask](/items/no-face-mask) (0.75%)
  * [Egg](/items/egg) (0.75%)
- * [Noface Card](/items/noface-card) (0.05%)
-
+ * [Noface Card](/items/noface-card) (0.1%)

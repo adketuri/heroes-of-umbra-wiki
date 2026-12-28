@@ -2,12 +2,14 @@
 title: Blue Slime
 description: ''
 published: true
-date: '2026-12-27T21:53:20.752Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - monsters
 editor: markdown
-dateCreated: '2023-02-18T23:33:33.150Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
+
+![Blue Slime](/monsters/images/blue-slime.png)
 
 :::block-tabs
 ::block-tab{label="Standard Stats"}
@@ -58,7 +60,7 @@ dateCreated: '2023-02-18T23:33:33.150Z'
 |WalkSpeed|50|
 |JumpPower|100|
 |ExpVal|18,000|
-|Money|20|
+|Money|28|
 |Projectile|No|
 |Element|Neutral|
 ::
@@ -81,5 +83,4 @@ dateCreated: '2023-02-18T23:33:33.150Z'
  * [Monster Meal](/items/monster-meal) (3%)
  * [Frost Orb](/items/frost-orb) (0.75%)
  * [Heal Ring](/items/heal-ring) (0.75%)
- * [Blue Slime Card](/items/blue-slime-card) (0.05%)
-
+ * [Blue Slime Card](/items/blue-slime-card) (0.1%)

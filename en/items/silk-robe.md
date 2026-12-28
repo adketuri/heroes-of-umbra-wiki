@@ -2,11 +2,11 @@
 title: Silk Robe
 description: A ghostly white casting robe.
 published: true
-date: '2023-09-17T03:24:45.636Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - items
 editor: markdown
-dateCreated: '2023-02-17T06:58:54.933Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
 
 A ghostly white casting robe.
@@ -27,5 +27,4 @@ A ghostly white casting robe.
 |Mdef|18|
 
 # Dropped From
- * [Ghost](/monsters/ghost) (1%)
-
+ * [Ghost](/monsters/ghost) (0.75%)

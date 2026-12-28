@@ -2,11 +2,11 @@
 title: Orb of Gatekeeper
 description: Touching a Gate heals HP.
 published: true
-date: '2024-06-22T21:18:15.619Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - items
 editor: markdown
-dateCreated: '2023-03-01T00:23:20.645Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
 
 Touching a Gate heals HP.
@@ -22,6 +22,5 @@ Touching a Gate heals HP.
 # Stats
 |Stat|Value|
 |-|-|
-|Crit|6|
-|Cdmg|4|
-
+|Atk|10|
+|Mdef|10|

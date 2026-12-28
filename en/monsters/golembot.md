@@ -2,12 +2,14 @@
 title: Golembot
 description: ''
 published: true
-date: '2026-12-27T21:53:27.230Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - monsters
 editor: markdown
-dateCreated: '2023-02-18T23:34:34.427Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
+
+![Golembot](/monsters/images/golembot.png)
 
 :::block-tabs
 ::block-tab{label="Standard Stats"}
@@ -58,7 +60,7 @@ dateCreated: '2023-02-18T23:34:34.427Z'
 |WalkSpeed|40|
 |JumpPower|80|
 |ExpVal|241,600|
-|Money|50|
+|Money|70|
 |Projectile|No|
 |Element|Neutral|
 ::
@@ -75,5 +77,4 @@ dateCreated: '2023-02-18T23:34:34.427Z'
  * [Monster Meal](/items/monster-meal) (3%)
  * [Bionic Arm](/items/bionic-arm) (0.75%)
  * [Egg](/items/egg) (0.75%)
- * [Golembot Card](/items/golembot-card) (0.05%)
-
+ * [Golembot Card](/items/golembot-card) (0.1%)

@@ -2,12 +2,14 @@
 title: Papa Troll
 description: ''
 published: true
-date: '2026-12-27T21:53:26.010Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - monsters
 editor: markdown
-dateCreated: '2023-02-18T23:35:13.632Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
+
+![Papa Troll](/monsters/images/papa-troll.png)
 
 :::block-tabs
 ::block-tab{label="Standard Stats"}
@@ -58,7 +60,7 @@ dateCreated: '2023-02-18T23:35:13.632Z'
 |WalkSpeed|40|
 |JumpPower|90|
 |ExpVal|11,600|
-|Money|100|
+|Money|140|
 |Projectile|Yes|
 |Element|Neutral|
 ::
@@ -68,7 +70,6 @@ dateCreated: '2023-02-18T23:35:13.632Z'
  * [forestboss (1)](/maps/forestboss)
 
 # Drops
- * [Troll Club](/items/troll-club) (11%)
- * [Troll Mask](/items/troll-mask) (11.25%)
- * [Papa Troll Card](/items/papa-troll-card) (0.05%)
-
+ * [Troll Mask](/items/troll-mask) (15%)
+ * [Troll Club](/items/troll-club) (15%)
+ * [Papa Troll Card](/items/papa-troll-card) (0.1%)

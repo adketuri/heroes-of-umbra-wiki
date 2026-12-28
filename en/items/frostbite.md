@@ -2,11 +2,11 @@
 title: Frostbite
 description: Additional 30% Stab damage
 published: true
-date: '2023-09-17T03:12:06.939Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - items
 editor: markdown
-dateCreated: '2023-02-17T06:44:20.223Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
 
 Additional 30% Stab damage
@@ -27,5 +27,4 @@ Additional 30% Stab damage
 |Def|15|
 
 # Dropped From
- * [Goose](/monsters/goose) (1%)
-
+ * [Goose](/monsters/goose) (0.75%)

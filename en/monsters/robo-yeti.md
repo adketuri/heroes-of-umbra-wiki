@@ -2,12 +2,14 @@
 title: Robo-Yeti
 description: ''
 published: true
-date: '2026-12-27T21:53:22.306Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - monsters
 editor: markdown
-dateCreated: '2023-02-18T23:35:49.588Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
+
+![Robo-Yeti](/monsters/images/robo-yeti.png)
 
 :::block-tabs
 ::block-tab{label="Standard Stats"}
@@ -58,7 +60,7 @@ dateCreated: '2023-02-18T23:35:49.588Z'
 |WalkSpeed|60|
 |JumpPower|80|
 |ExpVal|189,600|
-|Money|45|
+|Money|63|
 |Projectile|Yes|
 |Element|Neutral|
 ::
@@ -72,9 +74,8 @@ dateCreated: '2023-02-18T23:35:49.588Z'
  * [fact17 (20)](/maps/fact17)
 
 # Drops
- * [Yeti Essence](/items/yeti-essence) (Quest, 25%)
  * [Monster Feast](/items/monster-feast) (3%)
  * [Robo Antenna](/items/robo-antenna) (0.75%)
  * [Egg](/items/egg) (0.75%)
- * [Robo-Yeti Card](/items/robo-yeti-card) (0.05%)
-
+ * [Yeti Essence](/items/yeti-essence) (Quest, 25%)
+ * [Robo-Yeti Card](/items/robo-yeti-card) (0.1%)

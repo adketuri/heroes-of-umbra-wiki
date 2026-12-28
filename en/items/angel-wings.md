@@ -2,11 +2,11 @@
 title: Angel Wings
 description: Prevents visits to purgatory.
 published: true
-date: '2023-09-17T03:07:13.647Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - items
 editor: markdown
-dateCreated: '2023-02-17T06:38:51.538Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
 
 Prevents visits to purgatory.
@@ -25,4 +25,4 @@ Prevents visits to purgatory.
 |Cspd|15|
 
 # Found in Treasures On Maps
- * [fact04-g](/maps/fact04-g)
+ * [fact05](/maps/fact05)

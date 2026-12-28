@@ -2,11 +2,11 @@
 title: Bat Mask
 description: A strange mask full of dark energy.
 published: true
-date: '2023-09-17T03:07:55.770Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - items
 editor: markdown
-dateCreated: '2023-02-17T06:39:38.514Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
 
 A strange mask full of dark energy.
@@ -26,5 +26,4 @@ A strange mask full of dark energy.
 |Def|12|
 
 # Dropped From
- * [Bat](/monsters/bat) (1%)
-
+ * [Bat](/monsters/bat) (0.75%)

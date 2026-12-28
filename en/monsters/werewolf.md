@@ -2,12 +2,14 @@
 title: Werewolf
 description: ''
 published: true
-date: '2026-12-27T21:53:29.731Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - monsters
 editor: markdown
-dateCreated: '2023-02-18T23:36:32.552Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
+
+![Werewolf](/monsters/images/werewolf.png)
 
 :::block-tabs
 ::block-tab{label="Standard Stats"}
@@ -58,7 +60,7 @@ dateCreated: '2023-02-18T23:36:32.552Z'
 |WalkSpeed|60|
 |JumpPower|80|
 |ExpVal|20,521,600|
-|Money|180|
+|Money|252|
 |Projectile|Yes|
 |Element|Neutral|
 ::
@@ -70,5 +72,4 @@ dateCreated: '2023-02-18T23:36:32.552Z'
 # Drops
  * [Healing Grace](/items/healing-grace) (3%)
  * [Egg](/items/egg) (0.75%)
- * [Werewolf Card](/items/werewolf-card) (0.05%)
-
+ * [Werewolf Card](/items/werewolf-card) (0.1%)

@@ -2,11 +2,11 @@
 title: Apex MG
 description: A heavy gun that fires rapidly.
 published: true
-date: '2023-09-17T03:07:16.534Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - items
 editor: markdown
-dateCreated: '2023-02-17T06:38:54.992Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
 
 A heavy gun that fires rapidly.
@@ -26,7 +26,6 @@ A heavy gun that fires rapidly.
 |Crit|-10|
 
 # Dropped From
- * [Snowman](/monsters/snowman) (1%)
- * [Worker Yeti](/monsters/worker-yeti) (1%)
- * [Bee](/monsters/bee) (1%)
-
+ * [Snowman](/monsters/snowman) (0.75%)
+ * [Worker Yeti](/monsters/worker-yeti) (0.75%)
+ * [Bee](/monsters/bee) (0.75%)

@@ -2,12 +2,14 @@
 title: The Master
 description: ''
 published: true
-date: '2026-12-27T21:53:29.360Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - monsters
 editor: markdown
-dateCreated: '2023-09-16T23:45:47.715Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
+
+![The Master](/monsters/images/the-master.png)
 
 :::block-tabs
 ::block-tab{label="Standard Stats"}
@@ -47,12 +49,11 @@ dateCreated: '2023-09-16T23:45:47.715Z'
 |Matk|1,080|
 |Def|217|
 |Mdef|217|
-|ExpVal|3,200|
+|ExpVal|1,600|
 |Projectile|No|
 |Element|Neutral|
 ::
 :::
 
 # Drops
- * [The Master Card](/items/the-master-card) (0.05%)
-
+ * [The Master Card](/items/the-master-card) (0.1%)

@@ -1,15 +1,15 @@
 ---
 title: Robo-Spider Card
-description: A rare card from a monster.
+description: A card dropped from a monster.
 published: true
-date: '2023-09-17T03:24:00.633Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - items
 editor: markdown
-dateCreated: '2023-02-17T06:58:03.733Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
 
-A rare card from a monster.
+A card dropped from a monster.
 
 |Attribute|Value|
 |-|-|
@@ -22,4 +22,3 @@ A rare card from a monster.
 
 # Dropped From
  * [Robo-Spider](/monsters/robo-spider) (0.1%)
-

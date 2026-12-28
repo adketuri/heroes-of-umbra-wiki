@@ -2,12 +2,14 @@
 title: Egg
 description: ''
 published: true
-date: '2023-09-17T03:31:08.752Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - items
 editor: markdown
-dateCreated: '2023-02-19T00:49:45.909Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
+
+
 
 |Attribute|Value|
 |-|-|
@@ -19,24 +21,23 @@ dateCreated: '2023-02-19T00:49:45.909Z'
 
 
 # Dropped From
- * [Crab](/monsters/crab) (1%)
- * [Slime](/monsters/slime) (1%)
- * [Skeleton](/monsters/skeleton) (1%)
- * [Goblin](/monsters/goblin) (1%)
- * [Bat](/monsters/bat) (1%)
- * [Kappa](/monsters/kappa) (1%)
- * [Frog](/monsters/frog) (1%)
- * [Noface](/monsters/noface) (1%)
- * [Goose](/monsters/goose) (1%)
- * [Baby Yeti](/monsters/baby-yeti) (1%)
- * [Ghost](/monsters/ghost) (1%)
- * [Porcellus](/monsters/porcellus) (1%)
- * [Camo. Yeti](/monsters/camo-yeti) (1%)
- * [Robo-Yeti](/monsters/robo-yeti) (1%)
- * [Red Scuttlebot](/monsters/red-scuttlebot) (1%)
- * [Golembot](/monsters/golembot) (1%)
- * [Blue Scuttlebot](/monsters/blue-scuttlebot) (1%)
- * [Ghoul](/monsters/ghoul) (1%)
- * [Skellybrute](/monsters/skellybrute) (1%)
- * [Werewolf](/monsters/werewolf) (1%)
-
+ * [Crab](/monsters/crab) (0.75%)
+ * [Slime](/monsters/slime) (0.75%)
+ * [Skeleton](/monsters/skeleton) (0.75%)
+ * [Goblin](/monsters/goblin) (0.75%)
+ * [Bat](/monsters/bat) (0.75%)
+ * [Kappa](/monsters/kappa) (0.75%)
+ * [Frog](/monsters/frog) (0.75%)
+ * [Noface](/monsters/noface) (0.75%)
+ * [Goose](/monsters/goose) (0.75%)
+ * [Baby Yeti](/monsters/baby-yeti) (0.75%)
+ * [Ghost](/monsters/ghost) (0.75%)
+ * [Porcellus](/monsters/porcellus) (0.75%)
+ * [Camo. Yeti](/monsters/camo-yeti) (0.75%)
+ * [Robo-Yeti](/monsters/robo-yeti) (0.75%)
+ * [Red Scuttlebot](/monsters/red-scuttlebot) (0.75%)
+ * [Golembot](/monsters/golembot) (0.75%)
+ * [Blue Scuttlebot](/monsters/blue-scuttlebot) (0.75%)
+ * [Ghoul](/monsters/ghoul) (0.75%)
+ * [Skellybrute](/monsters/skellybrute) (0.75%)
+ * [Werewolf](/monsters/werewolf) (0.75%)

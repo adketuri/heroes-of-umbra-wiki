@@ -2,11 +2,11 @@
 title: Crafter's Signet
 description: Boosts the max level of a gem once.
 published: true
-date: '2023-09-17T03:10:04.553Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - items
 editor: markdown
-dateCreated: '2023-02-17T06:42:02.645Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
 
 Boosts the max level of a gem once.
@@ -21,7 +21,7 @@ Boosts the max level of a gem once.
 
 
 # Dropped From
- * [Goblin Spider](/monsters/goblin-spider) (1%)
+ * [Goblin Spider](/monsters/goblin-spider) (0.75%)
 
 # Found in Treasures On Maps
  * [field10](/maps/field10)

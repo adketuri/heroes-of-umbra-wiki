@@ -2,12 +2,14 @@
 title: Kappa Warrior
 description: ''
 published: true
-date: '2026-12-27T21:53:22.019Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - monsters
 editor: markdown
-dateCreated: '2023-02-18T23:34:52.291Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
+
+![Kappa Warrior](/monsters/images/kappa-warrior.png)
 
 :::block-tabs
 ::block-tab{label="Standard Stats"}
@@ -49,7 +51,7 @@ dateCreated: '2023-02-18T23:34:52.291Z'
 |WalkSpeed|40|
 |JumpPower|80|
 |ExpVal|3,000|
-|Money|17|
+|Money|23|
 |Projectile|No|
 |Element|Neutral|
 ::
@@ -66,5 +68,4 @@ dateCreated: '2023-02-18T23:34:52.291Z'
  * [Monster Food](/items/monster-food) (3%)
  * [Kappa Blade](/items/kappa-blade) (0.75%)
  * [Strongshot](/items/strongshot) (0.75%)
- * [Kappa Warrior Card](/items/kappa-warrior-card) (0.05%)
-
+ * [Kappa Warrior Card](/items/kappa-warrior-card) (0.1%)

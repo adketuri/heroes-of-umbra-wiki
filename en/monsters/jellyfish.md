@@ -2,12 +2,14 @@
 title: Jellyfish
 description: ''
 published: true
-date: '2026-12-27T21:53:28.951Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - monsters
 editor: markdown
-dateCreated: '2023-09-16T23:45:35.664Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
+
+![Jellyfish](/monsters/images/jellyfish.png)
 
 :::block-tabs
 ::block-tab{label="Standard Stats"}
@@ -49,7 +51,7 @@ dateCreated: '2023-09-16T23:45:35.664Z'
 |Matk|28|
 |WalkSpeed|30|
 |ExpVal|1,720|
-|Money|4|
+|Money|5|
 |Projectile|No|
 |Element|Neutral|
 ::
@@ -59,8 +61,7 @@ dateCreated: '2023-09-16T23:45:35.664Z'
  * [beachroad4 (20)](/maps/beachroad4)
 
 # Drops
- * [Jellyfish Bell](/items/jellyfish-bell) (Quest, 25%)
  * [Usali](/items/usali) (3%)
  * [Jellytam](/items/jellytam) (0.75%)
- * [Jellyfish Card](/items/jellyfish-card) (0.05%)
-
+ * [Jellyfish Bell](/items/jellyfish-bell) (Quest, 25%)
+ * [Jellyfish Card](/items/jellyfish-card) (0.1%)

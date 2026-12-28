@@ -2,11 +2,11 @@
 title: Monsters
 description: A list of all monsters
 published: true
-date: '2023-09-17T03:31:01.372Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - monsters
 editor: markdown
-dateCreated: '2023-02-18T23:46:37.199Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
 
  * [Crystal](/monsters/crystal)
@@ -14,7 +14,7 @@ dateCreated: '2023-02-18T23:46:37.199Z'
  * [The Master](/monsters/the-master)
  * [Hand of Strength](/monsters/hand-of-strength)
  * [Hand of Recovery](/monsters/hand-of-recovery)
- * [-](/monsters/-)
+ * [-](/monsters/)
  * [Crab](/monsters/crab)
  * [Jellyfish](/monsters/jellyfish)
  * [Slime](/monsters/slime)
@@ -74,4 +74,3 @@ dateCreated: '2023-02-18T23:46:37.199Z'
  * [Dark Brobot](/monsters/dark-brobot)
  * [Goblin Spider](/monsters/goblin-spider)
  * [Werewolf](/monsters/werewolf)
-

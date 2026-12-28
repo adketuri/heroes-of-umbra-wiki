@@ -2,11 +2,11 @@
 title: Orb of Stealth
 description: While Stealth is active, damage enemies passed through.
 published: true
-date: '2024-06-22T21:19:12.176Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - items
 editor: markdown
-dateCreated: '2023-09-11T05:49:05.907Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
 
 While Stealth is active, damage enemies passed through.
@@ -22,6 +22,5 @@ While Stealth is active, damage enemies passed through.
 # Stats
 |Stat|Value|
 |-|-|
-|Def|13|
-|Cdmg|8|
-
+|Mdef|18|
+|Crit|15|

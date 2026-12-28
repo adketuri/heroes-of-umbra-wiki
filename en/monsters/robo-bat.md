@@ -2,12 +2,14 @@
 title: Robo-Bat
 description: ''
 published: true
-date: '2026-12-27T21:53:26.969Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - monsters
 editor: markdown
-dateCreated: '2023-02-18T23:35:38.805Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
+
+![Robo-Bat](/monsters/images/robo-bat.png)
 
 :::block-tabs
 ::block-tab{label="Standard Stats"}
@@ -55,7 +57,7 @@ dateCreated: '2023-02-18T23:35:38.805Z'
 |Mdef|45|
 |WalkSpeed|35|
 |ExpVal|223,600|
-|Money|42|
+|Money|58|
 |Projectile|Yes|
 |Element|Neutral|
 ::
@@ -69,5 +71,4 @@ dateCreated: '2023-02-18T23:35:38.805Z'
 # Drops
  * [Hyper Usali](/items/hyper-usali) (3%)
  * [Ember Vest](/items/ember-vest) (0.75%)
- * [Robo-Bat Card](/items/robo-bat-card) (0.05%)
-
+ * [Robo-Bat Card](/items/robo-bat-card) (0.1%)

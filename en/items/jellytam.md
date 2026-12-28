@@ -2,11 +2,11 @@
 title: Jellytam
 description: Worn on the head. Don't worry, it won't sting.
 published: true
-date: '2023-09-17T03:43:12.423Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - items
 editor: markdown
-dateCreated: '2023-09-11T05:46:29.838Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
 
 Worn on the head. Don't worry, it won't sting.
@@ -27,5 +27,4 @@ Worn on the head. Don't worry, it won't sting.
 |Mdef|5|
 
 # Dropped From
- * [Jellyfish](/monsters/jellyfish) (1%)
-
+ * [Jellyfish](/monsters/jellyfish) (0.75%)

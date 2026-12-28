@@ -2,12 +2,14 @@
 title: Slime
 description: ''
 published: true
-date: '2026-12-27T21:53:26.431Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - monsters
 editor: markdown
-dateCreated: '2023-02-18T23:36:03.892Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
+
+![Slime](/monsters/images/slime.png)
 
 :::block-tabs
 ::block-tab{label="Standard Stats"}
@@ -49,7 +51,7 @@ dateCreated: '2023-02-18T23:36:03.892Z'
 |WalkSpeed|50|
 |JumpPower|80|
 |ExpVal|1,760|
-|Money|5|
+|Money|7|
 |Projectile|No|
 |Element|Neutral|
 ::
@@ -66,5 +68,4 @@ dateCreated: '2023-02-18T23:36:03.892Z'
  * [Speed Pill](/items/speed-pill) (3%)
  * [Slime Hat](/items/slime-hat) (0.75%)
  * [Egg](/items/egg) (0.75%)
- * [Slime Card](/items/slime-card) (0.05%)
-
+ * [Slime Card](/items/slime-card) (0.1%)

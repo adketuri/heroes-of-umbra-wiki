@@ -2,11 +2,11 @@
 title: Viking Helm
 description: Worn by ancient warriors of the North.
 published: true
-date: '2023-09-17T03:26:39.234Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - items
 editor: markdown
-dateCreated: '2023-02-17T07:01:05.483Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
 
 Worn by ancient warriors of the North.
@@ -27,5 +27,4 @@ Worn by ancient warriors of the North.
 |Crit|7|
 
 # Dropped From
- * [Viking Skeleton](/monsters/viking-skeleton) (1%)
-
+ * [Viking Skeleton](/monsters/viking-skeleton) (0.75%)

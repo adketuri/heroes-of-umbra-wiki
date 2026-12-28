@@ -2,11 +2,11 @@
 title: Mechanic Bag
 description: Holds 150 items.
 published: true
-date: '2023-09-17T03:15:38.795Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - items
 editor: markdown
-dateCreated: '2023-02-17T06:48:27.145Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
 
 Holds 150 items.
@@ -21,6 +21,5 @@ Holds 150 items.
 
 
 # Dropped From
- * [Red Scuttlebot](/monsters/red-scuttlebot) (1%)
- * [Blue Scuttlebot](/monsters/blue-scuttlebot) (1%)
-
+ * [Red Scuttlebot](/monsters/red-scuttlebot) (0.75%)
+ * [Blue Scuttlebot](/monsters/blue-scuttlebot) (0.75%)

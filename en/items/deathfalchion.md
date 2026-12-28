@@ -2,11 +2,11 @@
 title: Deathfalchion
 description: A dark sword with a mysterious power.
 published: true
-date: '2023-09-17T03:10:40.498Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - items
 editor: markdown
-dateCreated: '2023-02-17T06:42:42.827Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
 
 A dark sword with a mysterious power.
@@ -26,5 +26,4 @@ A dark sword with a mysterious power.
 |Crit|4|
 
 # Dropped From
- * [Brobot Spider](/monsters/brobot-spider) (1%)
-
+ * [Brobot Spider](/monsters/brobot-spider) (0.75%)

@@ -2,12 +2,14 @@
 title: Robo-Spider
 description: ''
 published: true
-date: '2026-12-27T21:53:26.297Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - monsters
 editor: markdown
-dateCreated: '2023-02-18T23:35:45.997Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
+
+![Robo-Spider](/monsters/images/robo-spider.png)
 
 :::block-tabs
 ::block-tab{label="Standard Stats"}
@@ -58,7 +60,7 @@ dateCreated: '2023-02-18T23:35:45.997Z'
 |WalkSpeed|40|
 |JumpPower|80|
 |ExpVal|301,600|
-|Money|50|
+|Money|70|
 |Projectile|Yes|
 |Element|Neutral|
 ::
@@ -75,5 +77,4 @@ dateCreated: '2023-02-18T23:35:45.997Z'
  * [Monster Feast](/items/monster-feast) (3%)
  * [Magma Knife](/items/magma-knife) (0.75%)
  * [Atk Gem (helm)](/items/atk-gem-helm) (0.75%)
- * [Robo-Spider Card](/items/robo-spider-card) (0.05%)
-
+ * [Robo-Spider Card](/items/robo-spider-card) (0.1%)

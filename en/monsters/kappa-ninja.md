@@ -2,12 +2,14 @@
 title: Kappa Ninja
 description: ''
 published: true
-date: '2026-12-27T21:53:23.888Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - monsters
 editor: markdown
-dateCreated: '2023-02-18T23:34:48.636Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
+
+![Kappa Ninja](/monsters/images/kappa-ninja.png)
 
 :::block-tabs
 ::block-tab{label="Standard Stats"}
@@ -58,7 +60,7 @@ dateCreated: '2023-02-18T23:34:48.636Z'
 |WalkSpeed|75|
 |JumpPower|110|
 |ExpVal|4,580|
-|Money|17|
+|Money|23|
 |Projectile|Yes|
 |Element|Neutral|
 ::
@@ -72,5 +74,4 @@ dateCreated: '2023-02-18T23:34:48.636Z'
  * [Monster Food](/items/monster-food) (3%)
  * [Battlecoat](/items/battlecoat) (0.75%)
  * [Ninja Hood](/items/ninja-hood) (0.75%)
- * [Kappa Ninja Card](/items/kappa-ninja-card) (0.05%)
-
+ * [Kappa Ninja Card](/items/kappa-ninja-card) (0.1%)

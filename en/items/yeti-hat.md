@@ -2,11 +2,11 @@
 title: Yeti Hat
 description: A fashionable white yeti-shaped hat.
 published: true
-date: '2023-09-17T03:27:41.124Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - items
 editor: markdown
-dateCreated: '2023-02-17T07:02:16.164Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
 
 A fashionable white yeti-shaped hat.
@@ -28,5 +28,4 @@ A fashionable white yeti-shaped hat.
 |Mdef|9|
 
 # Dropped From
- * [Baby Yeti](/monsters/baby-yeti) (1%)
-
+ * [Baby Yeti](/monsters/baby-yeti) (0.75%)

@@ -2,12 +2,14 @@
 title: Brobot Spider
 description: ''
 published: true
-date: '2026-12-27T21:53:21.330Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - monsters
 editor: markdown
-dateCreated: '2023-02-18T23:33:36.696Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
+
+![Brobot Spider](/monsters/images/brobot-spider.png)
 
 :::block-tabs
 ::block-tab{label="Standard Stats"}
@@ -58,7 +60,7 @@ dateCreated: '2023-02-18T23:33:36.696Z'
 |WalkSpeed|45|
 |JumpPower|80|
 |ExpVal|501,600|
-|Money|150|
+|Money|210|
 |Projectile|Yes|
 |Element|Neutral|
 ::
@@ -68,9 +70,8 @@ dateCreated: '2023-02-18T23:33:36.696Z'
  * [fact29 (40)](/maps/fact29)
 
 # Drops
- * [S. Brobot Essence](/items/s-brobot-essence) (Quest, 25%)
  * [Exp Potion](/items/exp-potion) (3%)
  * [Deathfalchion](/items/deathfalchion) (0.75%)
  * [Atk Gem (helm)](/items/atk-gem-helm) (0.75%)
- * [Brobot Spider Card](/items/brobot-spider-card) (0.05%)
-
+ * [S. Brobot Essence](/items/s-brobot-essence) (Quest, 25%)
+ * [Brobot Spider Card](/items/brobot-spider-card) (0.1%)

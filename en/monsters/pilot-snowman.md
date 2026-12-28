@@ -2,12 +2,14 @@
 title: Pilot Snowman
 description: ''
 published: true
-date: '2026-12-27T21:53:27.911Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - monsters
 editor: markdown
-dateCreated: '2023-02-18T23:35:17.238Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
+
+![Pilot Snowman](/monsters/images/pilot-snowman.png)
 
 :::block-tabs
 ::block-tab{label="Standard Stats"}
@@ -55,7 +57,7 @@ dateCreated: '2023-02-18T23:35:17.238Z'
 |Mdef|54|
 |WalkSpeed|45|
 |ExpVal|41,800|
-|Money|100|
+|Money|140|
 |Projectile|Yes|
 |Element|Neutral|
 ::
@@ -70,5 +72,4 @@ dateCreated: '2023-02-18T23:35:17.238Z'
 # Drops
  * [Hyper Usali](/items/hyper-usali) (3%)
  * [Pickaxe](/items/pickaxe) (0.75%)
- * [Pilot Snowman Card](/items/pilot-snowman-card) (0.05%)
-
+ * [Pilot Snowman Card](/items/pilot-snowman-card) (0.1%)

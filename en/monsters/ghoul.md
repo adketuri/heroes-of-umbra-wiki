@@ -2,12 +2,14 @@
 title: Ghoul
 description: ''
 published: true
-date: '2026-12-27T21:53:28.397Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - monsters
 editor: markdown
-dateCreated: '2023-09-11T06:01:02.316Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
+
+![Ghoul](/monsters/images/ghoul.png)
 
 :::block-tabs
 ::block-tab{label="Standard Stats"}
@@ -58,7 +60,7 @@ dateCreated: '2023-09-11T06:01:02.316Z'
 |WalkSpeed|65|
 |JumpPower|100|
 |ExpVal|4,771,600|
-|Money|140|
+|Money|196|
 |Projectile|No|
 |Element|Undead|
 ::
@@ -76,5 +78,4 @@ dateCreated: '2023-09-11T06:01:02.316Z'
  * [Seal of Faith](/items/seal-of-faith) (0.75%)
  * [Egg](/items/egg) (0.75%)
  * [Orb](/items/orb) (0.75%)
- * [Ghoul Card](/items/ghoul-card) (0.05%)
-
+ * [Ghoul Card](/items/ghoul-card) (0.1%)

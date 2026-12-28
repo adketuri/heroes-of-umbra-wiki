@@ -2,12 +2,14 @@
 title: Burning Slime
 description: ''
 published: true
-date: '2026-12-27T21:53:20.117Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - monsters
 editor: markdown
-dateCreated: '2023-02-18T23:33:47.431Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
+
+![Burning Slime](/monsters/images/burning-slime.png)
 
 :::block-tabs
 ::block-tab{label="Standard Stats"}
@@ -58,7 +60,7 @@ dateCreated: '2023-02-18T23:33:47.431Z'
 |WalkSpeed|55|
 |JumpPower|90|
 |ExpVal|101,600|
-|Money|36|
+|Money|50|
 |Projectile|No|
 |Element|Neutral|
 ::
@@ -72,5 +74,4 @@ dateCreated: '2023-02-18T23:33:47.431Z'
  * [Big Gem Box](/items/big-gem-box) (3%)
  * [Burnt Slime](/items/burnt-slime) (0.75%)
  * [Chaos Pouch](/items/chaos-pouch) (0.75%)
- * [Burning Slime Card](/items/burning-slime-card) (0.05%)
-
+ * [Burning Slime Card](/items/burning-slime-card) (0.1%)

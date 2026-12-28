@@ -2,11 +2,11 @@
 title: Orb of Wealth
 description: Boosts dropped Flips.
 published: true
-date: '2024-06-22T21:19:26.479Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - items
 editor: markdown
-dateCreated: '2023-02-17T06:56:18.666Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
 
 Boosts dropped Flips.
@@ -18,10 +18,4 @@ Boosts dropped Flips.
 |Sell Price|10,000 Flips|
 |Type|Orb|
 |Stackable|No|
-
-# Stats
-|Stat|Value|
-|-|-|
-|Def|10|
-|Hp|3|
 

@@ -2,12 +2,14 @@
 title: Bee
 description: ''
 published: true
-date: '2026-12-27T21:53:19.868Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - monsters
 editor: markdown
-dateCreated: '2023-02-18T23:33:18.691Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
+
+![Bee](/monsters/images/bee.png)
 
 :::block-tabs
 ::block-tab{label="Standard Stats"}
@@ -55,7 +57,7 @@ dateCreated: '2023-02-18T23:33:18.691Z'
 |Mdef|45|
 |WalkSpeed|35|
 |ExpVal|82,060|
-|Money|30|
+|Money|42|
 |Projectile|Yes|
 |Element|Neutral|
 ::
@@ -66,9 +68,8 @@ dateCreated: '2023-02-18T23:33:18.691Z'
  * [field08 (40)](/maps/field08)
 
 # Drops
- * [Honeycomb](/items/honeycomb) (Quest, 25%)
  * [Big Gem Box](/items/big-gem-box) (3%)
  * [Apex MG](/items/apex-mg) (0.75%)
  * [Atk Gem (helm)](/items/atk-gem-helm) (0.75%)
- * [Bee Card](/items/bee-card) (0.05%)
-
+ * [Honeycomb](/items/honeycomb) (Quest, 25%)
+ * [Bee Card](/items/bee-card) (0.1%)

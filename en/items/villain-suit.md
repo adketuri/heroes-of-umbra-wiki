@@ -2,11 +2,11 @@
 title: Villain Suit
 description: Become the number one villain.
 published: true
-date: '2023-09-17T03:26:45.316Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - items
 editor: markdown
-dateCreated: '2023-02-17T07:01:13.793Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
 
 Become the number one villain.
@@ -27,5 +27,4 @@ Become the number one villain.
 |Mdef|60|
 
 # Dropped From
- * [Brobot](/monsters/brobot) (1%)
-
+ * [Brobot](/monsters/brobot) (0.75%)

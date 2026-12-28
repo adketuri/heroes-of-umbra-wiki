@@ -2,11 +2,11 @@
 title: Frost Orb
 description: 30% chance to freeze on hit.
 published: true
-date: '2023-09-17T03:12:04.060Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - items
 editor: markdown
-dateCreated: '2023-02-17T06:44:16.927Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
 
 30% chance to freeze on hit.
@@ -26,5 +26,4 @@ dateCreated: '2023-02-17T06:44:16.927Z'
 |Matk|29|
 
 # Dropped From
- * [Blue Slime](/monsters/blue-slime) (1%)
-
+ * [Blue Slime](/monsters/blue-slime) (0.75%)

@@ -2,12 +2,14 @@
 title: Crystal
 description: ''
 published: true
-date: '2026-12-27T21:53:25.725Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - monsters
 editor: markdown
-dateCreated: '2023-02-18T23:34:01.741Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
+
+![Crystal](/monsters/images/crystal.png)
 
 :::block-tabs
 ::block-tab{label="Standard Stats"}
@@ -32,7 +34,7 @@ dateCreated: '2023-02-18T23:34:01.741Z'
 |HP|15|
 |Def|1,500,000|
 |Mdef|1,500,000|
-|ExpVal|3,200|
+|ExpVal|1,600|
 |Projectile|No|
 |Element|Neutral|
 ::
@@ -59,5 +61,4 @@ dateCreated: '2023-02-18T23:34:01.741Z'
  * [snow7 (1)](/maps/snow7)
 
 # Drops
- * [Crystal Card](/items/crystal-card) (0.05%)
-
+ * [Crystal Card](/items/crystal-card) (0.1%)

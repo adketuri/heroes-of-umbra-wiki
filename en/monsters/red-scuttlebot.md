@@ -2,12 +2,14 @@
 title: Red Scuttlebot
 description: ''
 published: true
-date: '2026-12-27T21:53:26.835Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - monsters
 editor: markdown
-dateCreated: '2023-02-18T23:35:31.592Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
+
+![Red Scuttlebot](/monsters/images/red-scuttlebot.png)
 
 :::block-tabs
 ::block-tab{label="Standard Stats"}
@@ -58,7 +60,7 @@ dateCreated: '2023-02-18T23:35:31.592Z'
 |WalkSpeed|120|
 |JumpPower|80|
 |ExpVal|197,600|
-|Money|45|
+|Money|63|
 |Projectile|No|
 |Element|Neutral|
 ::
@@ -74,5 +76,4 @@ dateCreated: '2023-02-18T23:35:31.592Z'
  * [Exp Potion](/items/exp-potion) (3%)
  * [Mechanic Bag](/items/mechanic-bag) (0.75%)
  * [Egg](/items/egg) (0.75%)
- * [Red Scuttlebot Card](/items/red-scuttlebot-card) (0.05%)
-
+ * [Red Scuttlebot Card](/items/red-scuttlebot-card) (0.1%)

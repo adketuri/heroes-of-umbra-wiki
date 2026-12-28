@@ -2,11 +2,11 @@
 title: Lava Ray
 description: A futuristic gun slightly warm to the touch.
 published: true
-date: '2023-09-17T03:14:44.916Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - items
 editor: markdown
-dateCreated: '2023-02-17T06:47:26.470Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
 
 A futuristic gun slightly warm to the touch.
@@ -26,5 +26,4 @@ A futuristic gun slightly warm to the touch.
 |Crit|5|
 
 # Dropped From
- * [Lava Zombie](/monsters/lava-zombie) (1%)
-
+ * [Lava Zombie](/monsters/lava-zombie) (0.75%)

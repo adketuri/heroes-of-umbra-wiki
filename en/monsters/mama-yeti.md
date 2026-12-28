@@ -2,12 +2,14 @@
 title: Mama Yeti
 description: ''
 published: true
-date: '2026-12-27T21:53:22.158Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - monsters
 editor: markdown
-dateCreated: '2023-02-18T23:35:03.009Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
+
+![Mama Yeti](/monsters/images/mama-yeti.png)
 
 :::block-tabs
 ::block-tab{label="Standard Stats"}
@@ -58,14 +60,13 @@ dateCreated: '2023-02-18T23:35:03.009Z'
 |WalkSpeed|40|
 |JumpPower|90|
 |ExpVal|1,701,600|
-|Money|200|
+|Money|280|
 |Projectile|Yes|
 |Element|Neutral|
 ::
 :::
 
 # Drops
- * [Yeti Armor](/items/yeti-armor) (11%)
- * [Angegar](/items/angegar) (11.25%)
- * [Mama Yeti Card](/items/mama-yeti-card) (0.05%)
-
+ * [Angegar](/items/angegar) (15%)
+ * [Yeti Armor](/items/yeti-armor) (15%)
+ * [Mama Yeti Card](/items/mama-yeti-card) (0.1%)

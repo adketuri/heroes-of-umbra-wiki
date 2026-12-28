@@ -2,11 +2,11 @@
 title: Orb of Cooling
 description: Prevents Burn.
 published: true
-date: '2024-06-22T21:17:34.435Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - items
 editor: markdown
-dateCreated: '2023-03-01T00:22:54.801Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
 
 Prevents Burn.
@@ -22,5 +22,5 @@ Prevents Burn.
 # Stats
 |Stat|Value|
 |-|-|
-|Hp|9|
-
+|Def|29|
+|Cspd|11|

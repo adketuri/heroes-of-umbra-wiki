@@ -2,11 +2,11 @@
 title: Orb of Immunity
 description: Reduces poison damage.
 published: true
-date: '2024-06-22T21:18:25.868Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - items
 editor: markdown
-dateCreated: '2024-06-22T21:18:22.530Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
 
 Reduces poison damage.
@@ -23,5 +23,4 @@ Reduces poison damage.
 |Stat|Value|
 |-|-|
 |Def|4|
-|Cdmg|14|
-
+|Crit|5|

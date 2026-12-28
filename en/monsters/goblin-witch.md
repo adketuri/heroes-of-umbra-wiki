@@ -2,12 +2,14 @@
 title: Goblin Witch
 description: ''
 published: true
-date: '2026-12-27T21:53:24.913Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - monsters
 editor: markdown
-dateCreated: '2023-02-18T23:34:27.066Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
+
+![Goblin Witch](/monsters/images/goblin-witch.png)
 
 :::block-tabs
 ::block-tab{label="Standard Stats"}
@@ -52,7 +54,7 @@ dateCreated: '2023-02-18T23:34:27.066Z'
 |WalkSpeed|65|
 |JumpPower|40|
 |ExpVal|1,960|
-|Money|14|
+|Money|19|
 |Projectile|No|
 |Element|Neutral|
 ::
@@ -62,9 +64,8 @@ dateCreated: '2023-02-18T23:34:27.066Z'
  * [forest_e (40)](/maps/forest-e)
 
 # Drops
- * [Cloth Piece](/items/cloth-piece) (Quest, 25%)
  * [Teleport Crystal](/items/teleport-crystal) (3%)
  * [Cursed Broom](/items/cursed-broom) (0.75%)
  * [Kappa Pouch](/items/kappa-pouch) (0.75%)
- * [Goblin Witch Card](/items/goblin-witch-card) (0.05%)
-
+ * [Cloth Piece](/items/cloth-piece) (Quest, 25%)
+ * [Goblin Witch Card](/items/goblin-witch-card) (0.1%)

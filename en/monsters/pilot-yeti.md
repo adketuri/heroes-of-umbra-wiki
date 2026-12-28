@@ -2,12 +2,14 @@
 title: Pilot Yeti
 description: ''
 published: true
-date: '2026-12-27T21:53:27.779Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - monsters
 editor: markdown
-dateCreated: '2023-02-18T23:35:20.778Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
+
+![Pilot Yeti](/monsters/images/pilot-yeti.png)
 
 :::block-tabs
 ::block-tab{label="Standard Stats"}
@@ -55,7 +57,7 @@ dateCreated: '2023-02-18T23:35:20.778Z'
 |Mdef|54|
 |WalkSpeed|35|
 |ExpVal|41,000|
-|Money|22|
+|Money|30|
 |Projectile|Yes|
 |Element|Neutral|
 ::
@@ -70,5 +72,4 @@ dateCreated: '2023-02-18T23:35:20.778Z'
 # Drops
  * [Hyper Usali](/items/hyper-usali) (3%)
  * [Pickaxe](/items/pickaxe) (0.75%)
- * [Pilot Yeti Card](/items/pilot-yeti-card) (0.05%)
-
+ * [Pilot Yeti Card](/items/pilot-yeti-card) (0.1%)

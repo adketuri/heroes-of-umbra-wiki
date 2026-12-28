@@ -2,11 +2,11 @@
 title: Leather Boots
 description: Lightweight jumping boots.
 published: true
-date: '2023-09-17T03:14:50.670Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - items
 editor: markdown
-dateCreated: '2023-02-17T06:47:33.473Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
 
 Lightweight jumping boots.
@@ -26,5 +26,4 @@ Lightweight jumping boots.
 |Crit|3|
 
 # Dropped From
- * [Beholder](/monsters/beholder) (1%)
-
+ * [Beholder](/monsters/beholder) (0.75%)

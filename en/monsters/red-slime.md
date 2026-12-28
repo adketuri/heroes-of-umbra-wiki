@@ -2,12 +2,14 @@
 title: Red Slime
 description: ''
 published: true
-date: '2026-12-27T21:53:24.777Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - monsters
 editor: markdown
-dateCreated: '2023-02-18T23:35:35.202Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
+
+![Red Slime](/monsters/images/red-slime.png)
 
 :::block-tabs
 ::block-tab{label="Standard Stats"}
@@ -58,7 +60,7 @@ dateCreated: '2023-02-18T23:35:35.202Z'
 |WalkSpeed|60|
 |JumpPower|100|
 |ExpVal|1,860|
-|Money|10|
+|Money|14|
 |Projectile|No|
 |Element|Neutral|
 ::
@@ -74,5 +76,4 @@ dateCreated: '2023-02-18T23:35:35.202Z'
  * [Luck Potion](/items/luck-potion) (3%)
  * [Spiked Boots](/items/spiked-boots) (0.75%)
  * [Slime Hat](/items/slime-hat) (0.75%)
- * [Red Slime Card](/items/red-slime-card) (0.05%)
-
+ * [Red Slime Card](/items/red-slime-card) (0.1%)

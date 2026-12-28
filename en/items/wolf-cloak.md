@@ -2,11 +2,11 @@
 title: Wolf Cloak
 description: A warm cloak made of wolf pelt.
 published: true
-date: '2023-09-17T03:27:16.087Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - items
 editor: markdown
-dateCreated: '2023-02-17T07:01:48.429Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
 
 A warm cloak made of wolf pelt.
@@ -29,7 +29,7 @@ A warm cloak made of wolf pelt.
 |Hp|5|
 
 # Dropped From
- * [Brown Wolf](/monsters/brown-wolf) (1%)
+ * [Brown Wolf](/monsters/brown-wolf) (0.75%)
 
 # Found in Treasures On Maps
  * [field11](/maps/field11)

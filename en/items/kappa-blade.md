@@ -2,11 +2,11 @@
 title: Kappa Blade
 description: A blade fashioned from cheap metal.
 published: true
-date: '2023-09-17T03:14:08.928Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - items
 editor: markdown
-dateCreated: '2023-02-17T06:46:43.774Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
 
 A blade fashioned from cheap metal.
@@ -25,5 +25,4 @@ A blade fashioned from cheap metal.
 |Atk|22|
 
 # Dropped From
- * [Kappa Warrior](/monsters/kappa-warrior) (1%)
-
+ * [Kappa Warrior](/monsters/kappa-warrior) (0.75%)

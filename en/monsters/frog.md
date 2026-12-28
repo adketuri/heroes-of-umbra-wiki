@@ -2,12 +2,14 @@
 title: Frog
 description: ''
 published: true
-date: '2026-12-27T21:53:22.719Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - monsters
 editor: markdown
-dateCreated: '2023-02-18T23:34:16.063Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
+
+![Frog](/monsters/images/frog.png)
 
 :::block-tabs
 ::block-tab{label="Standard Stats"}
@@ -58,7 +60,7 @@ dateCreated: '2023-02-18T23:34:16.063Z'
 |WalkSpeed|70|
 |JumpPower|110|
 |ExpVal|3,620|
-|Money|17|
+|Money|23|
 |Projectile|No|
 |Element|Neutral|
 ::
@@ -76,5 +78,4 @@ dateCreated: '2023-02-18T23:34:16.063Z'
  * [Spear](/items/spear) (0.75%)
  * [Egg](/items/egg) (0.75%)
  * [Jump Gem (arm)](/items/jump-gem-arm) (0.75%)
- * [Frog Card](/items/frog-card) (0.05%)
-
+ * [Frog Card](/items/frog-card) (0.1%)

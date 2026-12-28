@@ -2,11 +2,11 @@
 title: Green Revolver
 description: Sometimes poisons. Don't ask how it turned green.
 published: true
-date: '2023-09-17T03:12:54.335Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - items
 editor: markdown
-dateCreated: '2023-02-17T06:45:13.982Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
 
 Sometimes poisons. Don't ask how it turned green.
@@ -25,5 +25,4 @@ Sometimes poisons. Don't ask how it turned green.
 |Atk|19|
 
 # Dropped From
- * [Zombie](/monsters/zombie) (1%)
-
+ * [Zombie](/monsters/zombie) (0.75%)

@@ -2,11 +2,11 @@
 title: Slime Hat
 description: It's still alive. Wear it
 published: true
-date: '2023-09-17T03:25:03.486Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - items
 editor: markdown
-dateCreated: '2023-02-17T06:59:15.235Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
 
 It's still alive. Wear it
@@ -27,6 +27,5 @@ It's still alive. Wear it
 |Def|3|
 
 # Dropped From
- * [Slime](/monsters/slime) (1%)
- * [Red Slime](/monsters/red-slime) (1%)
-
+ * [Slime](/monsters/slime) (0.75%)
+ * [Red Slime](/monsters/red-slime) (0.75%)

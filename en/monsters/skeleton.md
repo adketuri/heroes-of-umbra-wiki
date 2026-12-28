@@ -2,12 +2,14 @@
 title: Skeleton
 description: ''
 published: true
-date: '2026-12-27T21:53:27.511Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - monsters
 editor: markdown
-dateCreated: '2023-02-18T23:35:56.655Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
+
+![Skeleton](/monsters/images/skeleton.png)
 
 :::block-tabs
 ::block-tab{label="Standard Stats"}
@@ -58,7 +60,7 @@ dateCreated: '2023-02-18T23:35:56.655Z'
 |WalkSpeed|50|
 |JumpPower|100|
 |ExpVal|1,900|
-|Money|10|
+|Money|14|
 |Projectile|Yes|
 |Element|Undead|
 ::
@@ -74,5 +76,4 @@ dateCreated: '2023-02-18T23:35:56.655Z'
  * [Usali](/items/usali) (3%)
  * [Bone Club](/items/bone-club) (0.75%)
  * [Egg](/items/egg) (0.75%)
- * [Skeleton Card](/items/skeleton-card) (0.05%)
-
+ * [Skeleton Card](/items/skeleton-card) (0.1%)

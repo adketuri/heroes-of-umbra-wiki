@@ -2,11 +2,11 @@
 title: Ember Vest
 description: A crimson-colored jacket.
 published: true
-date: '2023-09-17T03:11:12.962Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - items
 editor: markdown
-dateCreated: '2023-02-17T06:43:19.723Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
 
 A crimson-colored jacket.
@@ -27,5 +27,4 @@ A crimson-colored jacket.
 |Crit|14|
 
 # Dropped From
- * [Robo-Bat](/monsters/robo-bat) (1%)
-
+ * [Robo-Bat](/monsters/robo-bat) (0.75%)

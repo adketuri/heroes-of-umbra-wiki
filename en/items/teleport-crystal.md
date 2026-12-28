@@ -1,15 +1,15 @@
 ---
 title: Teleport Crystal
-description: Teleport to the nearest town.
+description: Teleport to the nearest town or another player.
 published: true
-date: '2023-09-17T03:26:15.039Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - items
 editor: markdown
-dateCreated: '2023-02-17T07:00:37.284Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
 
-Teleport to the nearest town.
+Teleport to the nearest town or another player.
 
 |Attribute|Value|
 |-|-|
@@ -23,4 +23,3 @@ Teleport to the nearest town.
 # Dropped From
  * [Goblin Witch](/monsters/goblin-witch) (3%)
  * [Camo. Yeti](/monsters/camo-yeti) (3%)
-

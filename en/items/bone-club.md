@@ -2,11 +2,11 @@
 title: Bone Club
 description: A large femur used as a weapon.
 published: true
-date: '2023-09-17T03:08:49.812Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - items
 editor: markdown
-dateCreated: '2023-02-17T06:40:38.859Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
 
 A large femur used as a weapon.
@@ -27,5 +27,4 @@ A large femur used as a weapon.
 |Crit|8|
 
 # Dropped From
- * [Skeleton](/monsters/skeleton) (1%)
-
+ * [Skeleton](/monsters/skeleton) (0.75%)

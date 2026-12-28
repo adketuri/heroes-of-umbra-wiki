@@ -2,12 +2,14 @@
 title: Brobot
 description: ''
 published: true
-date: '2026-12-27T21:53:21.197Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - monsters
 editor: markdown
-dateCreated: '2023-02-18T23:33:40.224Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
+
+![Brobot](/monsters/images/brobot.png)
 
 :::block-tabs
 ::block-tab{label="Standard Stats"}
@@ -58,7 +60,7 @@ dateCreated: '2023-02-18T23:33:40.224Z'
 |WalkSpeed|30|
 |JumpPower|60|
 |ExpVal|361,600|
-|Money|60|
+|Money|84|
 |Projectile|No|
 |Element|Neutral|
 ::
@@ -72,5 +74,4 @@ dateCreated: '2023-02-18T23:33:40.224Z'
  * [Hanatii](/items/hanatii) (3%)
  * [Villain Suit](/items/villain-suit) (0.75%)
  * [Matk Gem (helm)](/items/matk-gem-helm) (0.75%)
- * [Brobot Card](/items/brobot-card) (0.05%)
-
+ * [Brobot Card](/items/brobot-card) (0.1%)

@@ -2,11 +2,11 @@
 title: Frog Staff
 description: 30% chance to poison on hit.
 published: true
-date: '2023-09-17T03:12:00.658Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - items
 editor: markdown
-dateCreated: '2023-02-17T06:44:13.478Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
 
 30% chance to poison on hit.
@@ -27,5 +27,4 @@ dateCreated: '2023-02-17T06:44:13.478Z'
 |Cspd|20|
 
 # Dropped From
- * [Frog King](/monsters/frog-king) (11%)
-
+ * [Frog King](/monsters/frog-king) (15%)

@@ -2,11 +2,11 @@
 title: Backpack
 description: Holds 105 items.
 published: true
-date: '2023-09-17T03:07:40.631Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - items
 editor: markdown
-dateCreated: '2023-02-17T06:39:21.846Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
 
 Holds 105 items.
@@ -21,6 +21,5 @@ Holds 105 items.
 
 
 # Dropped From
- * [Dark Beholder](/monsters/dark-beholder) (1%)
- * [Red Frog](/monsters/red-frog) (1%)
-
+ * [Dark Beholder](/monsters/dark-beholder) (0.75%)
+ * [Red Frog](/monsters/red-frog) (0.75%)

@@ -2,11 +2,11 @@
 title: Cursed Dagger
 description: Defeat enemies to break the curse.
 published: true
-date: '2023-09-17T03:10:22.652Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - items
 editor: markdown
-dateCreated: '2023-02-17T06:42:22.646Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
 
 Defeat enemies to break the curse.
@@ -26,5 +26,4 @@ Defeat enemies to break the curse.
 |Crit|6|
 
 # Dropped From
- * [Goblin](/monsters/goblin) (1%)
-
+ * [Goblin](/monsters/goblin) (0.75%)

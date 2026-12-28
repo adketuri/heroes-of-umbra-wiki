@@ -2,11 +2,11 @@
 title: Dreamstone
 description: Boosts stats of next crafted equipment.
 published: true
-date: '2023-09-17T03:11:09.939Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - items
 editor: markdown
-dateCreated: '2023-02-17T06:43:16.476Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
 
 Boosts stats of next crafted equipment.
@@ -21,6 +21,5 @@ Boosts stats of next crafted equipment.
 
 
 # Found in Treasures On Maps
- * [snowinner6](/maps/snowinner6)
-# Found in Treasures On Maps
  * [cave_secret2](/maps/cave-secret2)
+ * [snowinner6](/maps/snowinner6)

@@ -2,12 +2,14 @@
 title: Dark Brobot
 description: ''
 published: true
-date: '2026-12-27T21:53:28.246Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - monsters
 editor: markdown
-dateCreated: '2023-09-11T06:00:45.950Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
+
+![Dark Brobot](/monsters/images/dark-brobot.png)
 
 :::block-tabs
 ::block-tab{label="Standard Stats"}
@@ -58,7 +60,7 @@ dateCreated: '2023-09-11T06:00:45.950Z'
 |WalkSpeed|35|
 |JumpPower|65|
 |ExpVal|10,501,600|
-|Money|160|
+|Money|224|
 |Projectile|Yes|
 |Element|Neutral|
 ::
@@ -74,5 +76,4 @@ dateCreated: '2023-09-11T06:00:45.950Z'
  * [Templar's Tunic](/items/templars-tunic) (0.75%)
  * [Scraps Stash](/items/scraps-stash) (0.75%)
  * [Templar Great Helm](/items/templar-great-helm) (0.75%)
- * [Dark Brobot Card](/items/dark-brobot-card) (0.05%)
-
+ * [Dark Brobot Card](/items/dark-brobot-card) (0.1%)

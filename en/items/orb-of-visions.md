@@ -2,11 +2,11 @@
 title: Orb of Visions
 description: Prevents Dark.
 published: true
-date: '2024-06-22T21:19:19.366Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - items
 editor: markdown
-dateCreated: '2023-09-11T05:49:12.548Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
 
 Prevents Dark.
@@ -22,6 +22,5 @@ Prevents Dark.
 # Stats
 |Stat|Value|
 |-|-|
-|Crit|5|
-|Cspd|16|
-
+|Mdef|6|
+|Crit|3|

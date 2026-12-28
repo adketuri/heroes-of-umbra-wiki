@@ -2,11 +2,11 @@
 title: Ninja Hood
 description: Weapon Throw Distance + 25%
 published: true
-date: '2023-09-17T03:21:41.933Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - items
 editor: markdown
-dateCreated: '2023-02-17T06:55:26.845Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
 
 Weapon Throw Distance + 25%
@@ -26,5 +26,4 @@ Weapon Throw Distance + 25%
 |Crit|7|
 
 # Dropped From
- * [Kappa Ninja](/monsters/kappa-ninja) (1%)
-
+ * [Kappa Ninja](/monsters/kappa-ninja) (0.75%)

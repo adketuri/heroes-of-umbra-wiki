@@ -2,11 +2,11 @@
 title: Orb of Gate
 description: Boosts damage of Spirit Gate.
 published: true
-date: '2024-06-22T21:18:12.054Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - items
 editor: markdown
-dateCreated: '2023-03-01T00:23:17.396Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
 
 Boosts damage of Spirit Gate.
@@ -22,5 +22,4 @@ Boosts damage of Spirit Gate.
 # Stats
 |Stat|Value|
 |-|-|
-|Hp|26|
-
+|Matk|6|

@@ -2,12 +2,14 @@
 title: Brown Wolf
 description: ''
 published: true
-date: '2026-12-27T21:53:21.466Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - monsters
 editor: markdown
-dateCreated: '2023-02-18T23:33:43.862Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
+
+![Brown Wolf](/monsters/images/brown-wolf.png)
 
 :::block-tabs
 ::block-tab{label="Standard Stats"}
@@ -58,7 +60,7 @@ dateCreated: '2023-02-18T23:33:43.862Z'
 |WalkSpeed|105|
 |JumpPower|90|
 |ExpVal|80,600|
-|Money|14|
+|Money|19|
 |Projectile|No|
 |Element|Neutral|
 ::
@@ -69,8 +71,7 @@ dateCreated: '2023-02-18T23:33:43.862Z'
  * [field09 (1)](/maps/field09)
 
 # Drops
- * [Wolf Pelt](/items/wolf-pelt) (Quest, 25%)
  * [Big Gem Box](/items/big-gem-box) (3%)
  * [Wolf Cloak](/items/wolf-cloak) (0.75%)
- * [Brown Wolf Card](/items/brown-wolf-card) (0.05%)
-
+ * [Wolf Pelt](/items/wolf-pelt) (Quest, 25%)
+ * [Brown Wolf Card](/items/brown-wolf-card) (0.1%)

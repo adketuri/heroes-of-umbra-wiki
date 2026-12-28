@@ -2,12 +2,14 @@
 title: Goblin Rider
 description: ''
 published: true
-date: '2026-12-27T21:53:23.181Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - monsters
 editor: markdown
-dateCreated: '2023-02-18T23:34:23.337Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
+
+![Goblin Rider](/monsters/images/goblin-rider.png)
 
 :::block-tabs
 ::block-tab{label="Standard Stats"}
@@ -58,7 +60,7 @@ dateCreated: '2023-02-18T23:34:23.337Z'
 |WalkSpeed|105|
 |JumpPower|90|
 |ExpVal|1,960|
-|Money|14|
+|Money|19|
 |Projectile|No|
 |Element|Neutral|
 ::
@@ -68,9 +70,8 @@ dateCreated: '2023-02-18T23:34:23.337Z'
  * [forest_f (20)](/maps/forest-f)
 
 # Drops
- * [Pumpkin](/items/pumpkin) (Quest, 25%)
  * [Gem Box](/items/gem-box) (3%)
  * [Wolf Armor](/items/wolf-armor) (0.75%)
  * [Kappa Pouch](/items/kappa-pouch) (0.75%)
- * [Goblin Rider Card](/items/goblin-rider-card) (0.05%)
-
+ * [Pumpkin](/items/pumpkin) (Quest, 25%)
+ * [Goblin Rider Card](/items/goblin-rider-card) (0.1%)

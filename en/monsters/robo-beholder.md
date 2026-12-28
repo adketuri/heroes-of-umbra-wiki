@@ -2,12 +2,14 @@
 title: Robo Beholder
 description: ''
 published: true
-date: '2026-12-27T21:53:26.166Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - monsters
 editor: markdown
-dateCreated: '2023-02-18T23:35:42.392Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
+
+![Robo Beholder](/monsters/images/robo-beholder.png)
 
 :::block-tabs
 ::block-tab{label="Standard Stats"}
@@ -52,7 +54,7 @@ dateCreated: '2023-02-18T23:35:42.392Z'
 |Def|45|
 |Mdef|15|
 |ExpVal|121,600|
-|Money|39|
+|Money|54|
 |Projectile|Yes|
 |Element|Neutral|
 ::
@@ -68,9 +70,8 @@ dateCreated: '2023-02-18T23:35:42.392Z'
  * [fact21 (40)](/maps/fact21)
 
 # Drops
- * [Beholder Essence](/items/beholder-essence) (Quest, 25%)
  * [Hanatii](/items/hanatii) (3%)
  * [Silver Brace](/items/silver-brace) (0.75%)
  * [Chaos Pouch](/items/chaos-pouch) (0.75%)
- * [Robo Beholder Card](/items/robo-beholder-card) (0.05%)
-
+ * [Beholder Essence](/items/beholder-essence) (Quest, 25%)
+ * [Robo Beholder Card](/items/robo-beholder-card) (0.1%)

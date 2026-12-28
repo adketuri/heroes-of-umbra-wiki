@@ -2,11 +2,11 @@
 title: Orb of Plasma Rain
 description: Auto-casts plasma rain.
 published: true
-date: '2024-06-22T21:18:37.700Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - items
 editor: markdown
-dateCreated: '2023-09-11T05:48:51.308Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
 
 Auto-casts plasma rain.
@@ -22,6 +22,5 @@ Auto-casts plasma rain.
 # Stats
 |Stat|Value|
 |-|-|
-|Mdef|18|
-|Cdmg|21|
-
+|Mdef|6|
+|Crit|12|

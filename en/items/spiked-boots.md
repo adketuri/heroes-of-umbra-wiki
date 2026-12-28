@@ -2,11 +2,11 @@
 title: Spiked Boots
 description: Heavy spiked boots. Ouch
 published: true
-date: '2023-09-17T03:25:36.613Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - items
 editor: markdown
-dateCreated: '2023-02-17T06:59:52.514Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
 
 Heavy spiked boots. Ouch
@@ -26,5 +26,4 @@ Heavy spiked boots. Ouch
 |Speed|-3|
 
 # Dropped From
- * [Red Slime](/monsters/red-slime) (1%)
-
+ * [Red Slime](/monsters/red-slime) (0.75%)

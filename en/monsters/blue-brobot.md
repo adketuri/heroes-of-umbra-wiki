@@ -2,12 +2,14 @@
 title: Blue Brobot
 description: ''
 published: true
-date: '2026-12-27T21:53:20.898Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - monsters
 editor: markdown
-dateCreated: '2023-02-18T23:33:25.966Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
+
+![Blue Brobot](/monsters/images/blue-brobot.png)
 
 :::block-tabs
 ::block-tab{label="Standard Stats"}
@@ -58,7 +60,7 @@ dateCreated: '2023-02-18T23:33:25.966Z'
 |WalkSpeed|30|
 |JumpPower|60|
 |ExpVal|461,600|
-|Money|60|
+|Money|84|
 |Projectile|No|
 |Element|Neutral|
 ::
@@ -71,5 +73,4 @@ dateCreated: '2023-02-18T23:33:25.966Z'
  * [Hanatii](/items/hanatii) (3%)
  * [Hero Suit](/items/hero-suit) (0.75%)
  * [Matk Gem (helm)](/items/matk-gem-helm) (0.75%)
- * [Blue Brobot Card](/items/blue-brobot-card) (0.05%)
-
+ * [Blue Brobot Card](/items/blue-brobot-card) (0.1%)

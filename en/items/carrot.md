@@ -2,11 +2,11 @@
 title: Carrot
 description: A carrot accessory. Not for eating.
 published: true
-date: '2023-09-17T03:09:31.505Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - items
 editor: markdown
-dateCreated: '2023-02-17T06:41:25.928Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
 
 A carrot accessory. Not for eating.
@@ -28,5 +28,4 @@ A carrot accessory. Not for eating.
 |Mdef|6|
 
 # Dropped From
- * [Snowman](/monsters/snowman) (1%)
-
+ * [Snowman](/monsters/snowman) (0.75%)

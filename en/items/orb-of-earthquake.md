@@ -2,11 +2,11 @@
 title: Orb of Earthquake
 description: Reduces cost of Earthquake by 1EP.
 published: true
-date: '2024-06-22T21:17:50.391Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - items
 editor: markdown
-dateCreated: '2023-03-01T00:23:05.243Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
 
 Reduces cost of Earthquake by 1EP.
@@ -22,5 +22,4 @@ Reduces cost of Earthquake by 1EP.
 # Stats
 |Stat|Value|
 |-|-|
-|Matk|4|
-
+|Hp|11|

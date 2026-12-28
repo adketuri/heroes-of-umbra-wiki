@@ -2,12 +2,14 @@
 title: Baby Yeti
 description: ''
 published: true
-date: '2026-12-27T21:53:21.752Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - monsters
 editor: markdown
-dateCreated: '2023-02-18T23:33:11.617Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
+
+![Baby Yeti](/monsters/images/baby-yeti.png)
 
 :::block-tabs
 ::block-tab{label="Standard Stats"}
@@ -58,7 +60,7 @@ dateCreated: '2023-02-18T23:33:11.617Z'
 |WalkSpeed|40|
 |JumpPower|90|
 |ExpVal|20,400|
-|Money|20|
+|Money|28|
 |Projectile|Yes|
 |Element|Neutral|
 ::
@@ -77,5 +79,4 @@ dateCreated: '2023-02-18T23:33:11.617Z'
  * [Monster Meal](/items/monster-meal) (3%)
  * [Yeti Hat](/items/yeti-hat) (0.75%)
  * [Egg](/items/egg) (0.75%)
- * [Baby Yeti Card](/items/baby-yeti-card) (0.05%)
-
+ * [Baby Yeti Card](/items/baby-yeti-card) (0.1%)

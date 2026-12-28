@@ -2,12 +2,14 @@
 title: Goblin Spider
 description: ''
 published: true
-date: '2026-12-27T21:53:28.546Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - monsters
 editor: markdown
-dateCreated: '2023-09-11T06:01:09.716Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
+
+![Goblin Spider](/monsters/images/goblin-spider.png)
 
 :::block-tabs
 ::block-tab{label="Standard Stats"}
@@ -58,7 +60,7 @@ dateCreated: '2023-09-11T06:01:09.716Z'
 |WalkSpeed|60|
 |JumpPower|80|
 |ExpVal|12,961,600|
-|Money|170|
+|Money|238|
 |Projectile|Yes|
 |Element|Neutral|
 ::
@@ -73,5 +75,4 @@ dateCreated: '2023-09-11T06:01:09.716Z'
  * [Luck Potion](/items/luck-potion) (3%)
  * [Scraps Stash](/items/scraps-stash) (0.75%)
  * [Crafter's Signet](/items/crafters-signet) (0.75%)
- * [Goblin Spider Card](/items/goblin-spider-card) (0.05%)
-
+ * [Goblin Spider Card](/items/goblin-spider-card) (0.1%)

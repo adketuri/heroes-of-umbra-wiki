@@ -2,12 +2,14 @@
 title: Worker Yeti
 description: ''
 published: true
-date: '2026-12-27T21:53:29.868Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - monsters
 editor: markdown
-dateCreated: '2023-02-18T23:36:36.270Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
+
+![Worker Yeti](/monsters/images/worker-yeti.png)
 
 :::block-tabs
 ::block-tab{label="Standard Stats"}
@@ -58,7 +60,7 @@ dateCreated: '2023-02-18T23:36:36.270Z'
 |WalkSpeed|45|
 |JumpPower|90|
 |ExpVal|39,000|
-|Money|22|
+|Money|30|
 |Projectile|No|
 |Element|Neutral|
 ::
@@ -68,9 +70,8 @@ dateCreated: '2023-02-18T23:36:36.270Z'
  * [snow16 (20)](/maps/snow16)
 
 # Drops
- * [Screw](/items/screw) (Quest, 25%)
  * [Hot Tea](/items/hot-tea) (3%)
  * [Pickaxe](/items/pickaxe) (0.75%)
  * [Apex MG](/items/apex-mg) (0.75%)
- * [Worker Yeti Card](/items/worker-yeti-card) (0.05%)
-
+ * [Screw](/items/screw) (Quest, 25%)
+ * [Worker Yeti Card](/items/worker-yeti-card) (0.1%)

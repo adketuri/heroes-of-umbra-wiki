@@ -2,12 +2,14 @@
 title: Camo. Yeti
 description: ''
 published: true
-date: '2026-12-27T21:53:20.290Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - monsters
 editor: markdown
-dateCreated: '2023-02-18T23:33:50.988Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
+
+![Camo. Yeti](/monsters/images/camo-yeti.png)
 
 :::block-tabs
 ::block-tab{label="Standard Stats"}
@@ -58,7 +60,7 @@ dateCreated: '2023-02-18T23:33:50.988Z'
 |WalkSpeed|50|
 |JumpPower|80|
 |ExpVal|63,600|
-|Money|12|
+|Money|16|
 |Projectile|Yes|
 |Element|Neutral|
 ::
@@ -77,5 +79,4 @@ dateCreated: '2023-02-18T23:33:50.988Z'
  * [Heal Ring](/items/heal-ring) (0.75%)
  * [Large Purse](/items/large-purse) (0.75%)
  * [Egg](/items/egg) (0.75%)
- * [Camo. Yeti Card](/items/camo-yeti-card) (0.05%)
-
+ * [Camo. Yeti Card](/items/camo-yeti-card) (0.1%)

@@ -2,11 +2,11 @@
 title: Orb of Destructive Snipe
 description: Increases range of detonated grenades.
 published: true
-date: '2024-06-22T21:17:46.487Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - items
 editor: markdown
-dateCreated: '2023-03-01T00:23:01.893Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
 
 Increases range of detonated grenades.
@@ -22,5 +22,5 @@ Increases range of detonated grenades.
 # Stats
 |Stat|Value|
 |-|-|
-|Atk|17|
-
+|Matk|12|
+|Crit|4|

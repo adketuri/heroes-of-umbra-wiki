@@ -2,12 +2,14 @@
 title: Snail
 description: ''
 published: true
-date: '2026-12-27T21:53:27.371Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - monsters
 editor: markdown
-dateCreated: '2023-02-18T23:36:07.539Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
+
+![Snail](/monsters/images/snail.png)
 
 :::block-tabs
 ::block-tab{label="Standard Stats"}
@@ -55,7 +57,7 @@ dateCreated: '2023-02-18T23:36:07.539Z'
 |Mdef|15|
 |WalkSpeed|25|
 |ExpVal|63,600|
-|Money|12|
+|Money|16|
 |Projectile|No|
 |Element|Neutral|
 ::
@@ -71,9 +73,8 @@ dateCreated: '2023-02-18T23:36:07.539Z'
  * [field12 (1)](/maps/field12)
 
 # Drops
- * [Snail Shell](/items/snail-shell) (Quest, 25%)
  * [Monster Meal](/items/monster-meal) (3%)
  * [Bol](/items/bol) (0.75%)
  * [Shell Armor](/items/shell-armor) (0.75%)
- * [Snail Card](/items/snail-card) (0.05%)
-
+ * [Snail Shell](/items/snail-shell) (Quest, 25%)
+ * [Snail Card](/items/snail-card) (0.1%)

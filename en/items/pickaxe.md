@@ -2,11 +2,11 @@
 title: Pickaxe
 description: A trusty pickaxe. No stab bonus.
 published: true
-date: '2023-09-17T03:22:42.375Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - items
 editor: markdown
-dateCreated: '2023-02-17T06:56:35.845Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
 
 A trusty pickaxe. No stab bonus.
@@ -26,7 +26,6 @@ A trusty pickaxe. No stab bonus.
 |Matk|30|
 
 # Dropped From
- * [Worker Yeti](/monsters/worker-yeti) (1%)
- * [Pilot Yeti](/monsters/pilot-yeti) (1%)
- * [Pilot Snowman](/monsters/pilot-snowman) (1%)
-
+ * [Worker Yeti](/monsters/worker-yeti) (0.75%)
+ * [Pilot Yeti](/monsters/pilot-yeti) (0.75%)
+ * [Pilot Snowman](/monsters/pilot-snowman) (0.75%)

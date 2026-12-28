@@ -2,12 +2,14 @@
 title: Viking Skeleton
 description: ''
 published: true
-date: '2026-12-27T21:53:24.374Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - monsters
 editor: markdown
-dateCreated: '2023-02-18T23:36:18.214Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
+
+![Viking Skeleton](/monsters/images/viking-skeleton.png)
 
 :::block-tabs
 ::block-tab{label="Standard Stats"}
@@ -58,7 +60,7 @@ dateCreated: '2023-02-18T23:36:18.214Z'
 |WalkSpeed|70|
 |JumpPower|10|
 |ExpVal|259,600|
-|Money|55|
+|Money|77|
 |Projectile|Yes|
 |Element|Undead|
 ::
@@ -72,5 +74,4 @@ dateCreated: '2023-02-18T23:36:18.214Z'
  * [Big Gem Box](/items/big-gem-box) (3%)
  * [Viking Helm](/items/viking-helm) (0.75%)
  * [Lasershroud ](/items/lasershroud) (0.75%)
- * [Viking Skeleton Card](/items/viking-skeleton-card) (0.05%)
-
+ * [Viking Skeleton Card](/items/viking-skeleton-card) (0.1%)

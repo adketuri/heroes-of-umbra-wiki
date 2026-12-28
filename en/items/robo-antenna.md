@@ -2,11 +2,11 @@
 title: Robo Antenna
 description: A little pom antenna for your head.
 published: true
-date: '2023-09-17T03:23:51.964Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - items
 editor: markdown
-dateCreated: '2023-02-17T06:57:53.363Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
 
 A little pom antenna for your head.
@@ -27,5 +27,4 @@ A little pom antenna for your head.
 |Cspd|4|
 
 # Dropped From
- * [Robo-Yeti](/monsters/robo-yeti) (1%)
-
+ * [Robo-Yeti](/monsters/robo-yeti) (0.75%)

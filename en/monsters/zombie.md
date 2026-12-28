@@ -2,12 +2,14 @@
 title: Zombie
 description: ''
 published: true
-date: '2026-12-27T21:53:29.996Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - monsters
 editor: markdown
-dateCreated: '2023-02-18T23:36:39.897Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
+
+![Zombie](/monsters/images/zombie.png)
 
 :::block-tabs
 ::block-tab{label="Standard Stats"}
@@ -55,7 +57,7 @@ dateCreated: '2023-02-18T23:36:39.897Z'
 |Mdef|15|
 |WalkSpeed|25|
 |ExpVal|2,020|
-|Money|12|
+|Money|16|
 |Projectile|Yes|
 |Element|Undead|
 ::
@@ -69,5 +71,4 @@ dateCreated: '2023-02-18T23:36:39.897Z'
  * [Usali](/items/usali) (3%)
  * [Magic Charm](/items/magic-charm) (0.75%)
  * [Green Revolver](/items/green-revolver) (0.75%)
- * [Zombie Card](/items/zombie-card) (0.05%)
-
+ * [Zombie Card](/items/zombie-card) (0.1%)

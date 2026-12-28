@@ -2,11 +2,11 @@
 title: Seal of Faith
 description: A ring signifying one's true faith.
 published: true
-date: '2023-09-17T03:45:35.777Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - items
 editor: markdown
-dateCreated: '2023-09-11T05:50:14.640Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
 
 A ring signifying one's true faith.
@@ -29,5 +29,4 @@ A ring signifying one's true faith.
 |Hp|5|
 
 # Dropped From
- * [Ghoul](/monsters/ghoul) (1%)
-
+ * [Ghoul](/monsters/ghoul) (0.75%)

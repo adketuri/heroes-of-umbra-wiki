@@ -2,12 +2,14 @@
 title: Dragonbot
 description: ''
 published: true
-date: '2026-12-27T21:53:27.104Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - monsters
 editor: markdown
-dateCreated: '2023-02-18T23:34:08.913Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
+
+![Dragonbot](/monsters/images/dragonbot.png)
 
 :::block-tabs
 ::block-tab{label="Standard Stats"}
@@ -58,7 +60,7 @@ dateCreated: '2023-02-18T23:34:08.913Z'
 |WalkSpeed|45|
 |JumpPower|80|
 |ExpVal|8,601,600|
-|Money|500|
+|Money|700|
 |Projectile|Yes|
 |Element|Neutral|
 ::
@@ -68,7 +70,6 @@ dateCreated: '2023-02-18T23:34:08.913Z'
  * [fact30 (1)](/maps/fact30)
 
 # Drops
- * [Evil Eye](/items/evil-eye) (11%)
- * [Mini Robo Yeti](/items/mini-robo-yeti) (11.25%)
- * [Dragonbot Card](/items/dragonbot-card) (0.05%)
-
+ * [Mini Robo Yeti](/items/mini-robo-yeti) (15%)
+ * [Evil Eye](/items/evil-eye) (15%)
+ * [Dragonbot Card](/items/dragonbot-card) (0.1%)

@@ -2,12 +2,14 @@
 title: Kappa
 description: ''
 published: true
-date: '2026-12-27T21:53:24.070Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - monsters
 editor: markdown
-dateCreated: '2023-02-18T23:34:55.883Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
+
+![Kappa](/monsters/images/kappa.png)
 
 :::block-tabs
 ::block-tab{label="Standard Stats"}
@@ -58,7 +60,7 @@ dateCreated: '2023-02-18T23:34:55.883Z'
 |WalkSpeed|50|
 |JumpPower|80|
 |ExpVal|2,700|
-|Money|15|
+|Money|21|
 |Projectile|No|
 |Element|Neutral|
 ::
@@ -76,5 +78,4 @@ dateCreated: '2023-02-18T23:34:55.883Z'
  * [Monster Food](/items/monster-food) (3%)
  * [Power Charm](/items/power-charm) (0.75%)
  * [Egg](/items/egg) (0.75%)
- * [Kappa Card](/items/kappa-card) (0.05%)
-
+ * [Kappa Card](/items/kappa-card) (0.1%)

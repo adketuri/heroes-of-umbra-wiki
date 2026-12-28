@@ -1,15 +1,15 @@
 ---
 title: Keep Beholder Card
-description: A rare card from a monster.
+description: A card dropped from a monster.
 published: true
-date: '2023-09-17T03:43:21.435Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - items
 editor: markdown
-dateCreated: '2023-09-11T05:46:41.785Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
 
-A rare card from a monster.
+A card dropped from a monster.
 
 |Attribute|Value|
 |-|-|
@@ -22,4 +22,3 @@ A rare card from a monster.
 
 # Dropped From
  * [Keep Beholder](/monsters/keep-beholder) (0.1%)
-

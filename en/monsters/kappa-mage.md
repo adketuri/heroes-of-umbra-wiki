@@ -2,12 +2,14 @@
 title: Kappa Mage
 description: ''
 published: true
-date: '2026-12-27T21:53:23.592Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - monsters
 editor: markdown
-dateCreated: '2023-02-18T23:34:45.107Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
+
+![Kappa Mage](/monsters/images/kappa-mage.png)
 
 :::block-tabs
 ::block-tab{label="Standard Stats"}
@@ -58,7 +60,7 @@ dateCreated: '2023-02-18T23:34:45.107Z'
 |WalkSpeed|55|
 |JumpPower|80|
 |ExpVal|3,040|
-|Money|17|
+|Money|23|
 |Projectile|Yes|
 |Element|Neutral|
 ::
@@ -75,5 +77,4 @@ dateCreated: '2023-02-18T23:34:45.107Z'
  * [Usali](/items/usali) (3%)
  * [Kappa Wand](/items/kappa-wand) (0.75%)
  * [Kappa Wand](/items/kappa-wand) (0.75%)
- * [Kappa Mage Card](/items/kappa-mage-card) (0.05%)
-
+ * [Kappa Mage Card](/items/kappa-mage-card) (0.1%)

@@ -2,11 +2,11 @@
 title: Porcellus Hat
 description: Adorable and wearable.
 published: true
-date: '2023-09-17T03:23:00.297Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - items
 editor: markdown
-dateCreated: '2023-02-17T06:56:56.110Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
 
 Adorable and wearable.
@@ -26,5 +26,4 @@ Adorable and wearable.
 |Def|12|
 
 # Dropped From
- * [Porcellus](/monsters/porcellus) (1%)
-
+ * [Porcellus](/monsters/porcellus) (0.75%)

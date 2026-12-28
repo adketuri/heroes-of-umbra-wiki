@@ -2,12 +2,14 @@
 title: Porcellus
 description: ''
 published: true
-date: '2026-12-27T21:53:26.696Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - monsters
 editor: markdown
-dateCreated: '2023-02-18T23:35:24.290Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
+
+![Porcellus](/monsters/images/porcellus.png)
 
 :::block-tabs
 ::block-tab{label="Standard Stats"}
@@ -58,7 +60,7 @@ dateCreated: '2023-02-18T23:35:24.290Z'
 |WalkSpeed|160|
 |JumpPower|100|
 |ExpVal|29,600|
-|Money|18|
+|Money|25|
 |Projectile|No|
 |Element|Neutral|
 ::
@@ -71,5 +73,4 @@ dateCreated: '2023-02-18T23:35:24.290Z'
  * [Luck Potion](/items/luck-potion) (3%)
  * [Porcellus Hat](/items/porcellus-hat) (0.75%)
  * [Egg](/items/egg) (0.75%)
- * [Porcellus Card](/items/porcellus-card) (0.05%)
-
+ * [Porcellus Card](/items/porcellus-card) (0.1%)

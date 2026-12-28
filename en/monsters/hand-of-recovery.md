@@ -2,12 +2,14 @@
 title: Hand of Recovery
 description: ''
 published: true
-date: '2026-12-27T21:53:28.680Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - monsters
 editor: markdown
-dateCreated: '2023-09-16T23:45:26.250Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
+
+![Hand of Recovery](/monsters/images/hand-of-recovery.png)
 
 :::block-tabs
 ::block-tab{label="Standard Stats"}
@@ -55,7 +57,7 @@ dateCreated: '2023-09-16T23:45:26.250Z'
 |Mdef|150|
 |WalkSpeed|60|
 |JumpPower|120|
-|ExpVal|3,200|
+|ExpVal|1,600|
 |Money|1|
 |Projectile|Yes|
 |Element|Neutral|
@@ -64,5 +66,4 @@ dateCreated: '2023-09-16T23:45:26.250Z'
 
 # Drops
  * [Usali](/items/usali) (3%)
- * [Hand of Recovery Card](/items/hand-of-recovery-card) (0.05%)
-
+ * [Hand of Recovery Card](/items/hand-of-recovery-card) (0.1%)

@@ -2,11 +2,11 @@
 title: Lasershroud
 description: A futuristic gun gently whirring from inside.
 published: true
-date: '2023-09-17T03:14:41.807Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - items
 editor: markdown
-dateCreated: '2023-02-17T06:47:23.043Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
 
 A futuristic gun gently whirring from inside.
@@ -26,5 +26,4 @@ A futuristic gun gently whirring from inside.
 |Crit|15|
 
 # Dropped From
- * [Viking Skeleton](/monsters/viking-skeleton) (1%)
-
+ * [Viking Skeleton](/monsters/viking-skeleton) (0.75%)

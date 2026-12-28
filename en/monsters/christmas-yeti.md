@@ -2,12 +2,14 @@
 title: Christmas Yeti
 description: ''
 published: true
-date: '2026-12-27T21:53:20.437Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - monsters
 editor: markdown
-dateCreated: '2023-02-18T23:33:54.601Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
+
+![Christmas Yeti](/monsters/images/christmas-yeti.png)
 
 :::block-tabs
 ::block-tab{label="Standard Stats"}
@@ -58,7 +60,7 @@ dateCreated: '2023-02-18T23:33:54.601Z'
 |WalkSpeed|40|
 |JumpPower|90|
 |ExpVal|31,000|
-|Money|22|
+|Money|30|
 |Projectile|No|
 |Element|Neutral|
 ::
@@ -75,5 +77,4 @@ dateCreated: '2023-02-18T23:33:54.601Z'
  * [Hot Tea](/items/hot-tea) (3%)
  * [Candy Cane](/items/candy-cane) (0.75%)
  * [Large Purse](/items/large-purse) (0.75%)
- * [Christmas Yeti Card](/items/christmas-yeti-card) (0.05%)
-
+ * [Christmas Yeti Card](/items/christmas-yeti-card) (0.1%)

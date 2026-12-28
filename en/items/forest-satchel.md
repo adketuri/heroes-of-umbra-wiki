@@ -2,11 +2,11 @@
 title: Forest Satchel
 description: Holds 60 items.
 published: true
-date: '2023-09-17T03:11:43.489Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - items
 editor: markdown
-dateCreated: '2023-02-17T06:43:53.410Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
 
 Holds 60 items.
@@ -21,5 +21,4 @@ Holds 60 items.
 
 
 # Dropped From
- * [Beholder](/monsters/beholder) (1%)
-
+ * [Beholder](/monsters/beholder) (0.75%)

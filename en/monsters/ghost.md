@@ -2,12 +2,14 @@
 title: Ghost
 description: ''
 published: true
-date: '2026-12-27T21:53:27.645Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - monsters
 editor: markdown
-dateCreated: '2023-02-18T23:34:19.821Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
+
+![Ghost](/monsters/images/ghost.png)
 
 :::block-tabs
 ::block-tab{label="Standard Stats"}
@@ -55,7 +57,7 @@ dateCreated: '2023-02-18T23:34:19.821Z'
 |Mdef|60|
 |JumpPower|30|
 |ExpVal|29,600|
-|Money|12|
+|Money|16|
 |Projectile|No|
 |Element|Undead|
 ::
@@ -70,5 +72,4 @@ dateCreated: '2023-02-18T23:34:19.821Z'
  * [Gem Box](/items/gem-box) (3%)
  * [Silk Robe](/items/silk-robe) (0.75%)
  * [Egg](/items/egg) (0.75%)
- * [Ghost Card](/items/ghost-card) (0.05%)
-
+ * [Ghost Card](/items/ghost-card) (0.1%)

@@ -2,11 +2,11 @@
 title: Large Purse
 description: Holds 120 items.
 published: true
-date: '2023-09-17T03:14:38.865Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - items
 editor: markdown
-dateCreated: '2023-02-17T06:47:19.723Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
 
 Holds 120 items.
@@ -21,6 +21,5 @@ Holds 120 items.
 
 
 # Dropped From
- * [Christmas Yeti](/monsters/christmas-yeti) (1%)
- * [Camo. Yeti](/monsters/camo-yeti) (1%)
-
+ * [Christmas Yeti](/monsters/christmas-yeti) (0.75%)
+ * [Camo. Yeti](/monsters/camo-yeti) (0.75%)

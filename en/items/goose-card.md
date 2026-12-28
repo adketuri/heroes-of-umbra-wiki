@@ -1,15 +1,15 @@
 ---
 title: Goose Card
-description: A rare card from a monster.
+description: A card dropped from a monster.
 published: true
-date: '2023-09-17T03:12:48.250Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - items
 editor: markdown
-dateCreated: '2023-02-17T06:45:07.217Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
 
-A rare card from a monster.
+A card dropped from a monster.
 
 |Attribute|Value|
 |-|-|
@@ -22,4 +22,3 @@ A rare card from a monster.
 
 # Dropped From
  * [Goose](/monsters/goose) (0.1%)
-

@@ -1,15 +1,15 @@
 ---
 title: Blue Scuttlebot Card
-description: A rare card from a monster.
+description: A card dropped from a monster.
 published: true
-date: '2023-09-17T03:08:37.851Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - items
 editor: markdown
-dateCreated: '2023-02-17T06:40:25.542Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
 
-A rare card from a monster.
+A card dropped from a monster.
 
 |Attribute|Value|
 |-|-|
@@ -22,4 +22,3 @@ A rare card from a monster.
 
 # Dropped From
  * [Blue Scuttlebot](/monsters/blue-scuttlebot) (0.1%)
-

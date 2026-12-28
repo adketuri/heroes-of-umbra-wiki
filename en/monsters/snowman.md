@@ -2,12 +2,14 @@
 title: Snowman
 description: ''
 published: true
-date: '2026-12-27T21:53:28.096Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - monsters
 editor: markdown
-dateCreated: '2023-02-18T23:36:11.104Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
+
+![Snowman](/monsters/images/snowman.png)
 
 :::block-tabs
 ::block-tab{label="Standard Stats"}
@@ -55,7 +57,7 @@ dateCreated: '2023-02-18T23:36:11.104Z'
 |Mdef|39|
 |JumpPower|70|
 |ExpVal|32,800|
-|Money|17|
+|Money|23|
 |Projectile|Yes|
 |Element|Neutral|
 ::
@@ -72,5 +74,4 @@ dateCreated: '2023-02-18T23:36:11.104Z'
  * [Hot Tea](/items/hot-tea) (3%)
  * [Carrot](/items/carrot) (0.75%)
  * [Apex MG](/items/apex-mg) (0.75%)
- * [Snowman Card](/items/snowman-card) (0.05%)
-
+ * [Snowman Card](/items/snowman-card) (0.1%)

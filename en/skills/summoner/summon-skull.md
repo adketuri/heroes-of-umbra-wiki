@@ -1,12 +1,12 @@
 ---
 title: 'Summon: Skull'
-description: 'Summons a creature that periodically shoots fireballs at enemies.'
+description: Summons a creature that periodically shoots fireballs at enemies.
 published: true
-date: '2026-12-27T22:37:56.000Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - skills
 editor: markdown
-dateCreated: '2026-12-04T21:46:10.567Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
 
 Summons a creature that periodically shoots fireballs at enemies.

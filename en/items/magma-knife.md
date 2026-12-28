@@ -2,11 +2,11 @@
 title: Magma Knife
 description: A dagger flowing with magma.
 published: true
-date: '2023-09-17T03:15:18.211Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - items
 editor: markdown
-dateCreated: '2023-02-17T06:48:03.721Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
 
 A dagger flowing with magma.
@@ -26,5 +26,4 @@ A dagger flowing with magma.
 |Crit|10|
 
 # Dropped From
- * [Robo-Spider](/monsters/robo-spider) (1%)
-
+ * [Robo-Spider](/monsters/robo-spider) (0.75%)

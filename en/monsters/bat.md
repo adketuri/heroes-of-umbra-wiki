@@ -2,12 +2,14 @@
 title: Bat
 description: ''
 published: true
-date: '2026-12-27T21:53:20.586Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - monsters
 editor: markdown
-dateCreated: '2023-02-18T23:33:15.154Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
+
+![Bat](/monsters/images/bat.png)
 
 :::block-tabs
 ::block-tab{label="Standard Stats"}
@@ -58,7 +60,7 @@ dateCreated: '2023-02-18T23:33:15.154Z'
 |WalkSpeed|80|
 |JumpPower|50|
 |ExpVal|2,640|
-|Money|12|
+|Money|16|
 |Projectile|No|
 |Element|Neutral|
 ::
@@ -78,5 +80,4 @@ dateCreated: '2023-02-18T23:33:15.154Z'
  * [Rage Potion](/items/rage-potion) (3%)
  * [Bat Mask](/items/bat-mask) (0.75%)
  * [Egg](/items/egg) (0.75%)
- * [Bat Card](/items/bat-card) (0.05%)
-
+ * [Bat Card](/items/bat-card) (0.1%)

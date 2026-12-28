@@ -2,12 +2,14 @@
 title: Goblin
 description: ''
 published: true
-date: '2026-12-27T21:53:23.747Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - monsters
 editor: markdown
-dateCreated: '2023-02-18T23:34:30.673Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
+
+![Goblin](/monsters/images/goblin.png)
 
 :::block-tabs
 ::block-tab{label="Standard Stats"}
@@ -58,7 +60,7 @@ dateCreated: '2023-02-18T23:34:30.673Z'
 |WalkSpeed|65|
 |JumpPower|85|
 |ExpVal|1,900|
-|Money|12|
+|Money|16|
 |Projectile|No|
 |Element|Neutral|
 ::
@@ -71,9 +73,8 @@ dateCreated: '2023-02-18T23:34:30.673Z'
  * [forest_f (20)](/maps/forest-f)
 
 # Drops
- * [Pumpkin](/items/pumpkin) (Quest, 25%)
  * [Usali](/items/usali) (3%)
  * [Cursed Dagger](/items/cursed-dagger) (0.75%)
  * [Egg](/items/egg) (0.75%)
- * [Goblin Card](/items/goblin-card) (0.05%)
-
+ * [Pumpkin](/items/pumpkin) (Quest, 25%)
+ * [Goblin Card](/items/goblin-card) (0.1%)

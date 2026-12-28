@@ -2,11 +2,11 @@
 title: Orb of Regenerate
 description: Increases Regen rate
 published: true
-date: '2024-06-22T21:18:47.950Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - items
 editor: markdown
-dateCreated: '2024-06-22T21:18:44.647Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
 
 Increases Regen rate
@@ -22,5 +22,4 @@ Increases Regen rate
 # Stats
 |Stat|Value|
 |-|-|
-|Matk|5|
-
+|Def|6|

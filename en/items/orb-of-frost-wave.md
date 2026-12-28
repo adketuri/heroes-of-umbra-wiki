@@ -2,11 +2,11 @@
 title: Orb of Frost Wave
 description: Frost Wave launches in both directions.
 published: true
-date: '2024-06-22T21:18:08.490Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - items
 editor: markdown
-dateCreated: '2023-03-01T05:36:17.183Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
 
 Frost Wave launches in both directions.
@@ -22,6 +22,5 @@ Frost Wave launches in both directions.
 # Stats
 |Stat|Value|
 |-|-|
-|Crit|9|
-|Cdmg|9|
-
+|Cspd|9|
+|Hp|15|

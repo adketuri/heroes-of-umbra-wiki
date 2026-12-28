@@ -2,11 +2,11 @@
 title: Orb of Phoenix Fist
 description: Reduces cost of Phoenix Fist by 1 Spirit.
 published: true
-date: '2024-06-22T21:18:34.222Z'
+date: '2026-12-28T00:35:53.000Z'
 tags:
   - items
 editor: markdown
-dateCreated: '2023-03-01T00:23:32.857Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
 
 Reduces cost of Phoenix Fist by 1 Spirit.
@@ -22,6 +22,4 @@ Reduces cost of Phoenix Fist by 1 Spirit.
 # Stats
 |Stat|Value|
 |-|-|
-|Mdef|1|
-|Cdmg|6|
-
+|Mdef|3|
