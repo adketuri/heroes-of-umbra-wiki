@@ -2,7 +2,7 @@
 title: Orb of Counter
 description: Countering has a chance to recover 1 EP.
 published: true
-date: '2026-12-28T00:35:53.000Z'
+date: '2026-12-28T00:41:17.000Z'
 tags:
   - items
 editor: markdown
@@ -19,7 +19,3 @@ Countering has a chance to recover 1 EP.
 |Type|Orb|
 |Stackable|No|
 
-# Stats
-|Stat|Value|
-|-|-|
-|Atk|5|

@@ -2,11 +2,11 @@
 title: Orb of Weapon Toss
 description: Throws three copies of your weapon.
 published: true
-date: '2024-06-22T21:19:30.098Z'
+date: '2026-12-28T00:41:17.000Z'
 tags:
   - items
 editor: markdown
-dateCreated: '2023-09-11T05:49:22.082Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
 
 Throws three copies of your weapon.
@@ -18,9 +18,4 @@ Throws three copies of your weapon.
 |Sell Price|10,000 Flips|
 |Type|Orb|
 |Stackable|No|
-
-# Stats
-|Stat|Value|
-|-|-|
-|Matk|14|
 

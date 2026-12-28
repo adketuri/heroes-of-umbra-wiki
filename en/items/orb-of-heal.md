@@ -2,7 +2,7 @@
 title: Orb of Heal
 description: Heal applies a self-regen buff.
 published: true
-date: '2026-12-28T00:35:53.000Z'
+date: '2026-12-28T00:41:17.000Z'
 tags:
   - items
 editor: markdown
@@ -19,8 +19,3 @@ Heal applies a self-regen buff.
 |Type|Orb|
 |Stackable|No|
 
-# Stats
-|Stat|Value|
-|-|-|
-|Cdmg|7|
-|Hp|5|

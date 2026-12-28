@@ -2,11 +2,11 @@
 title: Orb of Strike
 description: Attacks have a low chance to auto-cast Strike.
 published: true
-date: '2024-06-22T21:19:15.688Z'
+date: '2026-12-28T00:41:17.000Z'
 tags:
   - items
 editor: markdown
-dateCreated: '2023-03-01T00:23:59.220Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
 
 Attacks have a low chance to auto-cast Strike.
@@ -18,10 +18,4 @@ Attacks have a low chance to auto-cast Strike.
 |Sell Price|10,000 Flips|
 |Type|Orb|
 |Stackable|No|
-
-# Stats
-|Stat|Value|
-|-|-|
-|Atk|2|
-|Cspd|9|
 

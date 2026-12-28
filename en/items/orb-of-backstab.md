@@ -2,7 +2,7 @@
 title: Orb of Backstab
 description: Backstab deals full damage from both sides.
 published: true
-date: '2026-12-28T00:35:53.000Z'
+date: '2026-12-28T00:41:17.000Z'
 tags:
   - items
 editor: markdown
@@ -19,8 +19,3 @@ Backstab deals full damage from both sides.
 |Type|Orb|
 |Stackable|No|
 
-# Stats
-|Stat|Value|
-|-|-|
-|Atk|27|
-|Cdmg|5|

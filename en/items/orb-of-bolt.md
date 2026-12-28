@@ -2,11 +2,11 @@
 title: Orb of Bolt
 description: Bolt summons extra bolts targeting nearby enemies.
 published: true
-date: '2024-06-22T21:17:27.376Z'
+date: '2026-12-28T00:41:17.000Z'
 tags:
   - items
 editor: markdown
-dateCreated: '2023-03-01T00:22:48.203Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
 
 Bolt summons extra bolts targeting nearby enemies.
@@ -18,9 +18,4 @@ Bolt summons extra bolts targeting nearby enemies.
 |Sell Price|10,000 Flips|
 |Type|Orb|
 |Stackable|No|
-
-# Stats
-|Stat|Value|
-|-|-|
-|Atk|12|
 

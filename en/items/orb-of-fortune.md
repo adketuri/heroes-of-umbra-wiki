@@ -2,11 +2,11 @@
 title: Orb of Fortune
 description: Boosts item drop rate.
 published: true
-date: '2024-06-22T21:18:04.908Z'
+date: '2026-12-28T00:41:17.000Z'
 tags:
   - items
 editor: markdown
-dateCreated: '2023-03-01T00:22:44.919Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
 
 Boosts item drop rate.
@@ -18,10 +18,4 @@ Boosts item drop rate.
 |Sell Price|10,000 Flips|
 |Type|Orb|
 |Stackable|No|
-
-# Stats
-|Stat|Value|
-|-|-|
-|Matk|8|
-|Crit|16|
 

@@ -2,11 +2,11 @@
 title: Orb of Cyclone
 description: Boosts crit rate after using Cyclone.
 published: true
-date: '2024-06-22T21:17:41.392Z'
+date: '2026-12-28T00:41:17.000Z'
 tags:
   - items
 editor: markdown
-dateCreated: '2024-06-22T21:17:38.040Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
 
 Boosts crit rate after using Cyclone.
@@ -18,10 +18,4 @@ Boosts crit rate after using Cyclone.
 |Sell Price|10,000 Flips|
 |Type|Orb|
 |Stackable|No|
-
-# Stats
-|Stat|Value|
-|-|-|
-|Atk|4|
-|Matk|11|
 

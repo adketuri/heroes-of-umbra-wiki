@@ -2,11 +2,11 @@
 title: Orb of Point-Blank
 description: Point-Blank has a chance to refund 1 EP.
 published: true
-date: '2024-06-22T21:18:41.134Z'
+date: '2026-12-28T00:41:17.000Z'
 tags:
   - items
 editor: markdown
-dateCreated: '2023-09-11T05:48:55.200Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
 
 Point-Blank has a chance to refund 1 EP.
@@ -18,10 +18,4 @@ Point-Blank has a chance to refund 1 EP.
 |Sell Price|10,000 Flips|
 |Type|Orb|
 |Stackable|No|
-
-# Stats
-|Stat|Value|
-|-|-|
-|Mdef|11|
-|Crit|21|
 

@@ -2,7 +2,7 @@
 title: Orb of Exp
 description: Boosts earned exp.
 published: true
-date: '2026-12-28T00:35:53.000Z'
+date: '2026-12-28T00:41:17.000Z'
 tags:
   - items
 editor: markdown
@@ -19,7 +19,3 @@ Boosts earned exp.
 |Type|Orb|
 |Stackable|No|
 
-# Stats
-|Stat|Value|
-|-|-|
-|Matk|13|

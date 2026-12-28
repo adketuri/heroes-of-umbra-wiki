@@ -2,7 +2,7 @@
 title: Orb of Focus
 description: Removes defense reduction from Focus.
 published: true
-date: '2026-12-28T00:35:53.000Z'
+date: '2026-12-28T00:41:17.000Z'
 tags:
   - items
 editor: markdown
@@ -19,7 +19,3 @@ Removes defense reduction from Focus.
 |Type|Orb|
 |Stackable|No|
 
-# Stats
-|Stat|Value|
-|-|-|
-|Crit|9|

@@ -2,7 +2,7 @@
 title: Orb of Berserk
 description: Increases crit damage while berserked.
 published: true
-date: '2026-12-28T00:35:53.000Z'
+date: '2026-12-28T00:41:17.000Z'
 tags:
   - items
 editor: markdown
@@ -19,8 +19,3 @@ Increases crit damage while berserked.
 |Type|Orb|
 |Stackable|No|
 
-# Stats
-|Stat|Value|
-|-|-|
-|Crit|1|
-|Cspd|2|

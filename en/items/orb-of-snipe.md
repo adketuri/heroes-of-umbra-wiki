@@ -2,7 +2,7 @@
 title: Orb of Snipe
 description: Removes knockback from Snipe.
 published: true
-date: '2026-12-28T00:35:53.000Z'
+date: '2026-12-28T00:41:17.000Z'
 tags:
   - items
 editor: markdown
@@ -19,7 +19,3 @@ Removes knockback from Snipe.
 |Type|Orb|
 |Stackable|No|
 
-# Stats
-|Stat|Value|
-|-|-|
-|Def|8|

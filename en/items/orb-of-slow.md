@@ -2,7 +2,7 @@
 title: Orb of Slow
 description: Slow greatly slows enemies.
 published: true
-date: '2026-12-28T00:35:53.000Z'
+date: '2026-12-28T00:41:17.000Z'
 tags:
   - items
 editor: markdown
@@ -19,8 +19,3 @@ Slow greatly slows enemies.
 |Type|Orb|
 |Stackable|No|
 
-# Stats
-|Stat|Value|
-|-|-|
-|Atk|10|
-|Cspd|7|

@@ -2,11 +2,11 @@
 title: Orb of Magic Mastery
 description: Recovering EP also heals some HP.
 published: true
-date: '2024-06-22T21:18:30.841Z'
+date: '2026-12-28T00:41:17.000Z'
 tags:
   - items
 editor: markdown
-dateCreated: '2023-03-01T00:23:27.295Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
 
 Recovering EP also heals some HP.
@@ -18,10 +18,4 @@ Recovering EP also heals some HP.
 |Sell Price|10,000 Flips|
 |Type|Orb|
 |Stackable|No|
-
-# Stats
-|Stat|Value|
-|-|-|
-|Mdef|9|
-|Cdmg|16|
 

@@ -2,11 +2,11 @@
 title: Orb of Voices
 description: Prevents Silence.
 published: true
-date: '2024-06-22T21:19:22.926Z'
+date: '2026-12-28T00:41:17.000Z'
 tags:
   - items
 editor: markdown
-dateCreated: '2023-03-01T00:23:39.382Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
 
 Prevents Silence.
@@ -18,10 +18,4 @@ Prevents Silence.
 |Sell Price|10,000 Flips|
 |Type|Orb|
 |Stackable|No|
-
-# Stats
-|Stat|Value|
-|-|-|
-|Atk|11|
-|Matk|11|
 

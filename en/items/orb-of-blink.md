@@ -2,11 +2,11 @@
 title: Orb of Blink
 description: Adds additional hits to Blink.
 published: true
-date: '2024-06-22T21:17:18.245Z'
+date: '2026-12-28T00:41:17.000Z'
 tags:
   - items
 editor: markdown
-dateCreated: '2023-03-01T00:22:58.211Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
 
 Adds additional hits to Blink.
@@ -18,10 +18,4 @@ Adds additional hits to Blink.
 |Sell Price|10,000 Flips|
 |Type|Orb|
 |Stackable|No|
-
-# Stats
-|Stat|Value|
-|-|-|
-|Def|11|
-|Hp|6|
 

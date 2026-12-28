@@ -2,11 +2,11 @@
 title: Orb of Channel Spirits
 description: Channel Spirits also summons Spirit Strike repeatedly.
 published: true
-date: '2024-06-22T21:17:30.953Z'
+date: '2026-12-28T00:41:17.000Z'
 tags:
   - items
 editor: markdown
-dateCreated: '2023-03-01T00:22:51.507Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
 
 Channel Spirits also summons Spirit Strike repeatedly.
@@ -18,10 +18,4 @@ Channel Spirits also summons Spirit Strike repeatedly.
 |Sell Price|10,000 Flips|
 |Type|Orb|
 |Stackable|No|
-
-# Stats
-|Stat|Value|
-|-|-|
-|Def|4|
-|Mdef|7|
 
