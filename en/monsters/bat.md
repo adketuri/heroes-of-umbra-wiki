@@ -2,7 +2,7 @@
 title: Bat
 description: ''
 published: true
-date: '2026-12-28T00:35:53.000Z'
+date: '2026-12-31T07:30:36.000Z'
 tags:
   - monsters
 editor: markdown
@@ -69,12 +69,9 @@ dateCreated: '2023-02-16T00:00:00.000Z'
 # Found on Maps
  * [cave1 (20)](/maps/cave1)
  * [cave2 (20)](/maps/cave2)
- * [cave3 (20)](/maps/cave3)
  * [cave4 (20)](/maps/cave4)
  * [cave_c (40)](/maps/cave-c)
  * [cave_h (40)](/maps/cave-h)
- * [cave_i (40)](/maps/cave-i)
- * [cave_p (40)](/maps/cave-p)
 
 # Drops
  * [Rage Potion](/items/rage-potion) (3%)

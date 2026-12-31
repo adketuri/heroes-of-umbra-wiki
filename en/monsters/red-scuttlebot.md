@@ -2,7 +2,7 @@
 title: Red Scuttlebot
 description: ''
 published: true
-date: '2026-12-28T00:35:53.000Z'
+date: '2026-12-31T07:30:36.000Z'
 tags:
   - monsters
 editor: markdown
@@ -69,7 +69,6 @@ dateCreated: '2023-02-16T00:00:00.000Z'
 # Found on Maps
  * [fact04-c (40)](/maps/fact04-c)
  * [fact04-d (40)](/maps/fact04-d)
- * [fact04-f (40)](/maps/fact04-f)
  * [fact04-g (40)](/maps/fact04-g)
 
 # Drops

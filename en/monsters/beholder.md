@@ -2,7 +2,7 @@
 title: Beholder
 description: ''
 published: true
-date: '2026-12-28T00:35:53.000Z'
+date: '2026-12-31T07:30:36.000Z'
 tags:
   - monsters
 editor: markdown
@@ -61,7 +61,6 @@ dateCreated: '2023-02-16T00:00:00.000Z'
 :::
 
 # Found on Maps
- * [cave_x (20)](/maps/cave-x)
  * [forest1 (20)](/maps/forest1)
  * [forest2 (20)](/maps/forest2)
  * [forest3 (40)](/maps/forest3)

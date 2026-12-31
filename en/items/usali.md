@@ -2,11 +2,11 @@
 title: Usali
 description: Recovers 50 HP.
 published: true
-date: '2023-09-17T03:26:33.011Z'
+date: '2026-12-31T07:30:36.000Z'
 tags:
   - items
 editor: markdown
-dateCreated: '2023-02-17T07:00:58.144Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
 
 Recovers 50 HP.
@@ -26,9 +26,5 @@ Recovers 50 HP.
  * [Crab](/monsters/crab) (3%)
  * [Jellyfish](/monsters/jellyfish) (3%)
  * [Beholder](/monsters/beholder) (3%)
- * [Skeleton](/monsters/skeleton) (3%)
  * [Goblin](/monsters/goblin) (3%)
- * [Zombie](/monsters/zombie) (3%)
- * [Kappa Mage](/monsters/kappa-mage) (3%)
  * [Noface](/monsters/noface) (3%)
-

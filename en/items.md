@@ -2,7 +2,7 @@
 title: Items
 description: A list of all items
 published: true
-date: '2026-12-28T00:41:17.000Z'
+date: '2026-12-31T07:30:36.000Z'
 tags:
   - items
 editor: markdown
@@ -50,6 +50,8 @@ dateCreated: '2023-02-16T00:00:00.000Z'
  * [Super Exp. Potion](/items/super-exp-potion)
  * [Berserk Potion](/items/berserk-potion)
  * [Fortuna Potion](/items/fortuna-potion)
+ * [Swarm Potion](/items/swarm-potion)
+ * [Repel Potion](/items/repel-potion)
  * [Cloth Pouch](/items/cloth-pouch)
  * [Forest Satchel](/items/forest-satchel)
  * [Kappa Pouch](/items/kappa-pouch)

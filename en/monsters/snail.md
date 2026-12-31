@@ -2,7 +2,7 @@
 title: Snail
 description: ''
 published: true
-date: '2026-12-28T00:35:53.000Z'
+date: '2026-12-31T07:30:36.000Z'
 tags:
   - monsters
 editor: markdown
@@ -65,15 +65,15 @@ dateCreated: '2023-02-16T00:00:00.000Z'
 
 # Found on Maps
  * [field01 (40)](/maps/field01)
- * [field02 (1)](/maps/field02)
- * [field03 (1)](/maps/field03)
- * [field05 (1)](/maps/field05)
+ * [field02 (20)](/maps/field02)
+ * [field03 (20)](/maps/field03)
+ * [field05 (20)](/maps/field05)
  * [field10 (40)](/maps/field10)
  * [field11 (40)](/maps/field11)
- * [field12 (1)](/maps/field12)
+ * [field12 (20)](/maps/field12)
 
 # Drops
- * [Monster Meal](/items/monster-meal) (3%)
+ * [Swarm Potion](/items/swarm-potion) (3%)
  * [Bol](/items/bol) (0.75%)
  * [Shell Armor](/items/shell-armor) (0.75%)
  * [Snail Shell](/items/snail-shell) (Quest, 25%)

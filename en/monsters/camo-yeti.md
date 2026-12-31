@@ -2,7 +2,7 @@
 title: Camo. Yeti
 description: ''
 published: true
-date: '2026-12-28T00:35:53.000Z'
+date: '2026-12-31T07:30:36.000Z'
 tags:
   - monsters
 editor: markdown
@@ -67,12 +67,12 @@ dateCreated: '2023-02-16T00:00:00.000Z'
 :::
 
 # Found on Maps
- * [field02 (39)](/maps/field02)
- * [field03 (39)](/maps/field03)
- * [field05 (39)](/maps/field05)
+ * [field02 (20)](/maps/field02)
+ * [field03 (20)](/maps/field03)
+ * [field05 (20)](/maps/field05)
  * [field06 (39)](/maps/field06)
  * [field09 (39)](/maps/field09)
- * [field12 (39)](/maps/field12)
+ * [field12 (20)](/maps/field12)
 
 # Drops
  * [Teleport Crystal](/items/teleport-crystal) (3%)

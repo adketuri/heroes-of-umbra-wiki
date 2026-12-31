@@ -2,11 +2,11 @@
 title: Super Usali
 description: Recovers 250 HP.
 published: true
-date: '2023-09-17T03:26:06.250Z'
+date: '2026-12-31T07:30:36.000Z'
 tags:
   - items
 editor: markdown
-dateCreated: '2023-02-17T07:00:26.885Z'
+dateCreated: '2023-02-16T00:00:00.000Z'
 ---
 
 Recovers 250 HP.
@@ -21,8 +21,6 @@ Recovers 250 HP.
 
 
 # Dropped From
- * [Dark Beholder](/monsters/dark-beholder) (3%)
  * [Frog](/monsters/frog) (3%)
  * [Red Frog](/monsters/red-frog) (3%)
  * [Keep Beholder](/monsters/keep-beholder) (3%)
-

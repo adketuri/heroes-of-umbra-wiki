@@ -2,7 +2,7 @@
 title: Robo-Yeti
 description: ''
 published: true
-date: '2026-12-28T00:35:53.000Z'
+date: '2026-12-31T07:30:36.000Z'
 tags:
   - monsters
 editor: markdown
@@ -67,7 +67,6 @@ dateCreated: '2023-02-16T00:00:00.000Z'
 :::
 
 # Found on Maps
- * [fact07 (40)](/maps/fact07)
  * [fact10 (40)](/maps/fact10)
  * [fact12 (20)](/maps/fact12)
  * [fact15 (40)](/maps/fact15)
