@@ -2,11 +2,239 @@
 title: Version History
 description: All the changelogs
 published: true
-date: '2026-12-15T05:00:06.785Z'
+date: '2027-01-01T17:48:53.725Z'
 tags: []
 editor: markdown
 dateCreated: '2023-03-18T17:09:04.395Z'
 ---
+
+#1.5.4
+## New stuff
+
+-   Added **[Swarm Potion](https://wiki.heroesofumbra.com/items/swarm-potion) and [Repel Potion](https://wiki.heroesofumbra.com/items/repel-potion)** to control mob spawn rates. Spawn rates are slightly reduced in non-rebirth play. Some tricky platforming maps have had mobs removed.
+
+-   Added the boss defeated banner/results to story bosses, instead of just the Orb Garden boss.
+
+-   Players may switch an in-progress server to rebirth mode whenever someone rebirths. Non-rebirth players will get an item to automatically rebirth if they'd like (regardless of game progress).
+
+-   Rebalanced some factory maps: more powerful fans, slightly less frustrating platforming for non-rebirth.
+
+-   Better controller support: glyph names appear in the HUD, with options to swap xbox/nintendo/playstation, just text, no icons at the moment.
+
+## Balance
+
+-   Mage nerf: I previously buffed Fireball. That's dialed back a bit slightly. (it was stronger than Frost Wave! Which costs twice as much.) Rank 9 went from 360% -> 300%
+
+-   Mage buff: Bolt goes from 375% -> 650% to accommodate its expensive cost and difficulty targeting.
+
+-   Mage buff: Frost Wave got a damage boost from 280% -> 700% and omitted the forced 1s cooldown.
+
+-   Corrected Hot Tea regen. It can stack with Cruelty now.
+
+## Bugfixes
+
+-   Fixed fans push strength. They're now back to where they were before.
+
+-   Resolved an issue where a story boss defeated could sometimes skip the cutscene trigger in multiplayer.
+
+-   Hazards (Icicles, Fireballs from the ceiling) didn't work in maps without enemies
+
+-   Fixed a bad keybinding in the settings.ini file causing a crash
+
+-   Tuned multiplayer position updates to be less jerky. These are much smoother now: since the last update dropped packet sizes by about half, I upped the frequency of player position packets from 20hz to 30hz.
+
+-   Network players that switch maps should disappear immediately, instead of lingering for 2s or so.
+
+## Dreamstone
+
+-   If there's an error connecting, there's a details page you can access on the website for more information... assuming you're able to access the internet.
+
+-   Players moved off dreamstone back to local saves are considered "archived" on the service. They can be restored, or swapped for another set of characters.
+
+-   Added options to explicitly retry if there's an issue connecting.
+
+-   Added a TOS/Privacy Policy page
+
+# 1.5.3
+## Orb Gardens
+
+-   Medusa's Poison Gas is nerfed slightly. Instead of poison clouds stacking damage, the damage ramps up over time.
+
+-   Medusa drops more poison clouds in harder gardens: up to about twice as many by rank 100, and 2.5x by rank 150.
+
+-   Medusa's curse got a big buff. It now blocks all healing for some time, scaled by Orb Rank (5 -> 20 seconds)
+
+-   Garden monsters drop 40% more money.
+
+-   Monsters no longer spawn right on top of you.
+
+-   The seams between garden rooms look cleaner. Every doorway now has the same standard size, so rooms line up better, and the odd rock
+    corners at the joins are mostly fixed.
+
+-   Gardens load *much* faster, especially large high-rank ones.
+
+## Movement and Multiplayer
+
+-   **Massive** improvement to bandwidth in co-op games. We're talking ~50%-60% reduction in multiplayer traffic by fixing a regression syncing hitboxes.
+
+-   Improved network player motion. It's still not perfect, but there should be less jitter when moving, jumping, or riding platforms.
+
+-   In IP Connection Mode, choosing join now searches your local network for existing games. You can still manually enter an IP Address.
+
+-   One-way platforms: hold down and press jump to drop down. Let me know what this breaks.
+
+-   Hold up or down to pose or crouch, respectively. (This is purely cosmetic lol.)
+
+-   A paused game, like a slow map load, no longer causes disconnects.
+
+## Economy
+
+-   Rebirth repair costs 10,000 instead of 50,000.
+
+-   Deluxe gems scale based on their level. Low level gems sell for fewer shards.
+
+## Gear
+
+-   Fixed the lock option not working on pets.
+
+-   Fixed transparent items showing up wrong.
+
+## Save Sync (Dreamstone)
+
+-   QR code logins. Scan the code with your phone, log in on your device, and you're in. (You can still copy/paste keys if you prefer...?)
+
+-   The logged-in homepage now pulls updates straight from Steam.
+
+-   (Subscribers-only) Resocket gems on your gear. Success rates match your blacksmith level, plus the 10% bonus from a [Four-leaf Clover](https://wiki.heroesofumbra.com/en/items/four-leaf-clover).
+
+-   (Subscribers-only) The [shop](https://dreamstone.alcuria.net/shop) now includes daily spins, which occasionally award out items and money.
+
+-   The game handles Dreamstone rate limits better.
+
+-   Unlinking keeps your storage and card album intact.
+
+## Controls and UI
+
+-   Fixed holding attack on a controller sometimes letting go of the attack.
+
+-   Controller bindings map Cancel independently. Certain buttons can also overlap with skills (e.g., Confirm)
+
+-   The HUD's hotkey labels switch to controller names when you use a controller. Before, saving settings reset them to keyboard keys.
+
+-   Fixed a rare HUD crash while disconnected at low frame rates.
+
+-   Loading is faster, and big maps run more smoothly.
+
+# 1.5.1 & 1.5.2
+## New Features
+
+-   **Rebirth Potion** - Joining a rebirth server with a character who has never rebirthed gives you a Rebirth Potion, to quickly rebirth regardless of your character's progress.
+
+-   **Ending teaser** - There's a new scene after the credits with a hint about where to go next.
+
+-   **Beach islander** - The islander on the beach is always there now. Until you can rebirth, they'll tell you your next story goal.
+
+-   **Victory banners** - Story bosses now end with a big "Boss Defeated!" title, and the Orb Garden with "Gardens Cleared!"
+
+-   **Orb Garden results** - After beating the Medusa, everyone sees a podium ranking boss damage, kills, healing, chests opened, damage taken, biggest hit, and deaths.
+
+-   **Silk Bandana** - A new helm in the Orb Garden loot pool.
+
+-   **Shockwaves** - New screen distortion effects on earthquakes, boss slams, Leap landings, Rupture, Blitz,Phoenix Fist, and Rocket explosions.
+
+-   **Kit hotkeys** - Bind a kit to Ctrl + a number key with /kit hotkey <name> <0-9> (and clear it with /kit unbind <0-9>). The modifier key can be changed with kitModifier in settings.ini.
+
+## Orb Garden
+
+-   Exploration progress (revealed area) is synchronized across all players.
+
+-   The world map is replaced with a large, scrollable view of the garden while you're inside one.
+
+-   Dead ends turn red on the minimap once explored.
+
+-   Garden length now better scales with rank.
+
+-   Added 37 new room layouts and repaired 14 broken rooms.
+
+-   Gem shard chests now give more shards, scaling with rank.
+
+-   **Garden Haggler** reworked: +1% haggle chance per 2 ranks, plus a chance (once per trader) that a failed haggle doesn't make them leave.
+
+-   **Essence Hoarder** reworked: now +5% Orb Essence gained per rank (max rank is now 10).
+
+## Balance
+
+-   Crit damage bonuses (gear, Berserk orb, fountain blessing) were boosting every hit. They now only apply to crits.
+
+-   Weapon type bonuses now multiply separately instead of stacking with mastery.
+
+-   Daggers now benefit from weapon knowledge.
+
+-   Stealth hits now count as skill damage.
+
+-   Blitz: 1430% at rank 1, up to 2500% at rank 9.
+
+-   Phoenix Fist has its own formula: 1200% at rank 1, up to 2000% at rank 9.
+
+-   Rupture: 500% at rank 1, up to 1300% at rank 9.
+
+-   Bomblobber has a lower proc chance and a longer cooldown (3s, was 1s).
+
+-   Ruthless has half the EP gain chance on kills made by your summons.
+
+-   All Brobots start their earthquakes at 60% HP.
+
+-   Gems sell for more shards, and higher tiers sell for more.
+
+-   Axolotl Helm costs 300 (was 400).
+
+-   Loot stays on the ground for 2 minutes (was 1), and maps can hold more drops.
+
+-   Monster spawn points adjusted in 17 maps.
+
+## Interface & Quality of Life
+
+-   Pickup notices now show what you just looted next to your total (e.g. "10 + 1,000 f"), then count it in.
+
+-   Large numbers are shortened (10k, 4.5m, 1.2b) in damage numbers, menus, and shops.
+
+-   Fullscreen switches instantly without a restart, F11 to toggle.
+
+## Fixes
+
+-   Boss enrage, Doom Floor, and wall effects never triggered on dedicated servers, and hosts got a double enrage.
+
+-   Auto-cast summons weren't visible to other players.
+
+-   Barriers, sanctuaries, and summons now show for everyone, including players who join or change maps later. The Yeti Boss's wind effect shows for players who enter mid-fight.
+
+-   Platforms could disappear when hosting, or get stuck on some maps.
+
+-   Monsters could jump to wrong positions right after changing maps.
+
+-   Removing a gem while storage was full could delete the gem.
+
+-   Storage never drops items when loading, even over capacity.
+
+-   At high attack speed, gun bullets could vanish mid-flight.
+
+-   Fixed menu text clipping on screens that aren't 16:9.
+
+## [Dreamstone Website](https://dreamstone.alcuria.net/tools/orb-ranks)
+
+-   [**Orb Ranks tool**](https://dreamstone.alcuria.net/tools/orb-ranks) - Slide through Orb Garden ranks to see chest odds, vendor stock, boss rewards, and difficulty.
+
+-   **Character cards** - Download or share an image of your character with stats, gear, gems, and skills from the profile screen.
+
+-   Gear tooltips show an item's stats without its socketed gems.
+
+-   Fixed shop purchases wiping your shards, scraps, and essence (sorry....)
+
+-   Fixed a crash viewing profiles of characters with speed gems.
+
+-   Fixed inventories sometimes showing under the wrong character.
+
+-   Website item updated for 1.5.2 gear.
 
 # 1.5.0
 ## Card Albums & Blessings
